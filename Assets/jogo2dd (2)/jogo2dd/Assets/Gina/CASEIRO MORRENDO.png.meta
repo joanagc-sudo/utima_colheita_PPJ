@@ -1,0 +1,820 @@
+fileFormatVersion: 2
+guid: 4a47bd0279be77f45b340e2c4fb17652
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8901652050030989521
+    second: CASEIRO MORRENDO_0
+  - first:
+      213: 8015714186834967237
+    second: CASEIRO MORRENDO_1
+  - first:
+      213: -8957715065560422433
+    second: CASEIRO MORRENDO_2
+  - first:
+      213: 8970006654082218165
+    second: CASEIRO MORRENDO_3
+  - first:
+      213: -7181807993291925265
+    second: CASEIRO MORRENDO_4
+  - first:
+      213: 4642372255366513303
+    second: CASEIRO MORRENDO_5
+  - first:
+      213: 2081031789378284049
+    second: CASEIRO MORRENDO_6
+  - first:
+      213: 4022419863705306863
+    second: CASEIRO MORRENDO_7
+  - first:
+      213: -1600559894746605762
+    second: CASEIRO MORRENDO_8
+  - first:
+      213: 6365629676599178060
+    second: CASEIRO MORRENDO_9
+  - first:
+      213: -7216747282568425302
+    second: CASEIRO MORRENDO_10
+  - first:
+      213: -4090376421261823800
+    second: CASEIRO MORRENDO_11
+  - first:
+      213: 8928754325843748805
+    second: CASEIRO MORRENDO_12
+  - first:
+      213: -8525764679020025949
+    second: CASEIRO MORRENDO_13
+  - first:
+      213: -8597067488532884257
+    second: CASEIRO MORRENDO_14
+  - first:
+      213: 3132984568313845621
+    second: CASEIRO MORRENDO_15
+  - first:
+      213: 2051264694502249969
+    second: CASEIRO MORRENDO_16
+  - first:
+      213: -8724987520700169214
+    second: CASEIRO MORRENDO_17
+  - first:
+      213: -5277826435520877569
+    second: CASEIRO MORRENDO_18
+  - first:
+      213: 2652131284227262362
+    second: CASEIRO MORRENDO_19
+  - first:
+      213: -8465457968968194830
+    second: CASEIRO MORRENDO_20
+  - first:
+      213: 9099785070781566043
+    second: CASEIRO MORRENDO_21
+  - first:
+      213: -9020206195873478861
+    second: CASEIRO MORRENDO_22
+  - first:
+      213: 5405394018685920855
+    second: CASEIRO MORRENDO_23
+  - first:
+      213: -954725557524529228
+    second: CASEIRO MORRENDO_24
+  - first:
+      213: 3248778110093178413
+    second: CASEIRO MORRENDO_25
+  - first:
+      213: -7257090555916285513
+    second: CASEIRO MORRENDO_26
+  - first:
+      213: 1191947370859418724
+    second: CASEIRO MORRENDO_27
+  - first:
+      213: -617441134772143837
+    second: CASEIRO MORRENDO_28
+  - first:
+      213: -8929581908850802532
+    second: CASEIRO MORRENDO_29
+  - first:
+      213: -1316454687356437226
+    second: CASEIRO MORRENDO_30
+  - first:
+      213: -4992033729663925111
+    second: CASEIRO MORRENDO_31
+  - first:
+      213: 8760736195186520916
+    second: CASEIRO MORRENDO_32
+  - first:
+      213: -7168655007205620005
+    second: CASEIRO MORRENDO_33
+  - first:
+      213: 4949508317837461801
+    second: CASEIRO MORRENDO_34
+  - first:
+      213: 6894240070200739440
+    second: CASEIRO MORRENDO_35
+  - first:
+      213: -361394325852461720
+    second: CASEIRO MORRENDO_36
+  - first:
+      213: 6649791502015865979
+    second: CASEIRO MORRENDO_37
+  - first:
+      213: -2806459665811681914
+    second: CASEIRO MORRENDO_38
+  - first:
+      213: 8860498322248993290
+    second: CASEIRO MORRENDO_39
+  - first:
+      213: -1547647736342854913
+    second: CASEIRO MORRENDO_40
+  - first:
+      213: -3847356123205409255
+    second: CASEIRO MORRENDO_41
+  - first:
+      213: -8785656572861973992
+    second: CASEIRO MORRENDO_42
+  - first:
+      213: 5650065238898934552
+    second: CASEIRO MORRENDO_43
+  - first:
+      213: -7276665537689943918
+    second: CASEIRO MORRENDO_44
+  - first:
+      213: -7325987684858753886
+    second: CASEIRO MORRENDO_45
+  - first:
+      213: 912692823685997387
+    second: CASEIRO MORRENDO_46
+  - first:
+      213: 5025475536271825853
+    second: CASEIRO MORRENDO_47
+  - first:
+      213: 5229717620877454612
+    second: CASEIRO MORRENDO_48
+  - first:
+      213: 4943966946919186447
+    second: CASEIRO MORRENDO_49
+  - first:
+      213: 3952047395843500379
+    second: CASEIRO MORRENDO_50
+  - first:
+      213: -2394753997705508033
+    second: CASEIRO MORRENDO_51
+  - first:
+      213: 942806253285905565
+    second: CASEIRO MORRENDO_52
+  - first:
+      213: 4273406023116744051
+    second: CASEIRO MORRENDO_53
+  - first:
+      213: 8128798852327645002
+    second: CASEIRO MORRENDO_54
+  - first:
+      213: 6889495934146655043
+    second: CASEIRO MORRENDO_55
+  - first:
+      213: -2029671773382906942
+    second: CASEIRO MORRENDO_56
+  - first:
+      213: -4049933457740310321
+    second: CASEIRO MORRENDO_57
+  - first:
+      213: 2795836548888729688
+    second: CASEIRO MORRENDO_58
+  - first:
+      213: 2429166444560880958
+    second: CASEIRO MORRENDO_59
+  - first:
+      213: -3467525184180194601
+    second: CASEIRO MORRENDO_60
+  - first:
+      213: -6160967808777335916
+    second: CASEIRO MORRENDO_61
+  - first:
+      213: -6959820387583492816
+    second: CASEIRO MORRENDO_62
+  - first:
+      213: -442147601135265895
+    second: CASEIRO MORRENDO_63
+  - first:
+      213: 3713248598343891614
+    second: CASEIRO MORRENDO_64
+  - first:
+      213: 7496295919564952701
+    second: CASEIRO MORRENDO_65
+  - first:
+      213: 5531594078975169742
+    second: CASEIRO MORRENDO_66
+  - first:
+      213: -5848425962223378485
+    second: CASEIRO MORRENDO_67
+  - first:
+      213: 5711204746305645332
+    second: CASEIRO MORRENDO_68
+  - first:
+      213: 7202219860794393374
+    second: CASEIRO MORRENDO_69
+  - first:
+      213: 2171483116636104533
+    second: CASEIRO MORRENDO_70
+  - first:
+      213: -5161663483761840204
+    second: CASEIRO MORRENDO_71
+  - first:
+      213: -5153639882759476524
+    second: CASEIRO MORRENDO_72
+  - first:
+      213: 2612903632443794648
+    second: CASEIRO MORRENDO_73
+  - first:
+      213: 1083692167082680892
+    second: CASEIRO MORRENDO_74
+  - first:
+      213: -7891399993702689723
+    second: CASEIRO MORRENDO_75
+  - first:
+      213: 6517853028170637288
+    second: CASEIRO MORRENDO_76
+  - first:
+      213: -8016134796052527787
+    second: CASEIRO MORRENDO_77
+  - first:
+      213: -1149549109382588379
+    second: CASEIRO MORRENDO_78
+  - first:
+      213: 6081038628297944496
+    second: CASEIRO MORRENDO_79
+  - first:
+      213: 1959949089161806929
+    second: CASEIRO MORRENDO_80
+  - first:
+      213: 1255580937094902827
+    second: CASEIRO MORRENDO_81
+  - first:
+      213: -293998321644905881
+    second: CASEIRO MORRENDO_82
+  - first:
+      213: -3747308425236085873
+    second: CASEIRO MORRENDO_83
+  - first:
+      213: 3270906930924454278
+    second: CASEIRO MORRENDO_84
+  - first:
+      213: -4151812893019939643
+    second: CASEIRO MORRENDO_85
+  - first:
+      213: -5692025046506322882
+    second: CASEIRO MORRENDO_86
+  - first:
+      213: 7194754250536265666
+    second: CASEIRO MORRENDO_87
+  - first:
+      213: -1987647342991099972
+    second: CASEIRO MORRENDO_88
+  - first:
+      213: -8291125838458018049
+    second: CASEIRO MORRENDO_89
+  - first:
+      213: -4402270709864439263
+    second: CASEIRO MORRENDO_90
+  - first:
+      213: 5945817635304424457
+    second: CASEIRO MORRENDO_91
+  - first:
+      213: -6148280525745526360
+    second: CASEIRO MORRENDO_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2026
+        width: 322
+        height: 424
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d099346065098b70800000000000000
+      internalID: 8901652050030989521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1802
+        width: 322
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca7b5775998d3f60800000000000000
+      internalID: 8015714186834967237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_2
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 2085
+        width: 322
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd72b1e9b9dcfa380800000000000000
+      internalID: -8957715065560422433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1856
+        width: 297
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8f579d68ddb7c70800000000000000
+      internalID: 8970006654082218165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_4
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 2128
+        width: 322
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe816c25ea7155c90800000000000000
+      internalID: -7181807993291925265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_5
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1894
+        width: 197
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792004c48f40d6040800000000000000
+      internalID: 4642372255366513303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_6
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 2157
+        width: 322
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a203cf26f41ec10800000000000000
+      internalID: 2081031789378284049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_9
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 2218
+        width: 322
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43f06dd672475850800000000000000
+      internalID: 6365629676599178060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_15
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 1270
+        width: 161
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57790299dd89a7b20800000000000000
+      internalID: 3132984568313845621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_18
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1269
+        width: 178
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbac9ce1d461c6b0800000000000000
+      internalID: -5277826435520877569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_34
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 1260
+        width: 175
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9290b89679f20b440800000000000000
+      internalID: 4949508317837461801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_35
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1284
+        width: 111
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076449c01d24daf50800000000000000
+      internalID: 6894240070200739440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_38
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1287
+        width: 111
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d45de9dc37d09d0800000000000000
+      internalID: -2806459665811681914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_70
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 790
+        width: 148
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5576adab368a22e10800000000000000
+      internalID: 2171483116636104533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_73
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 794
+        width: 213
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4e32c8206e24420800000000000000
+      internalID: 2612903632443794648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_76
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 795
+        width: 144
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef905acbc0147a50800000000000000
+      internalID: 6517853028170637288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_79
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 784
+        width: 168
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bda029e960346450800000000000000
+      internalID: 6081038628297944496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_86
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 784
+        width: 155
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e344d5ab06dd101b0800000000000000
+      internalID: -5692025046506322882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CASEIRO MORRENDO_91
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 291
+        width: 146
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904c29313a9c38250800000000000000
+      internalID: 5945817635304424457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: a207d51000067ad409fa5bfccb8e2db6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      CASEIRO MORRENDO_7: -1322361471
+      CASEIRO MORRENDO_8: -635982409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
