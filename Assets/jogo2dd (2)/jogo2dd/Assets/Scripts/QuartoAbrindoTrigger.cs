@@ -5,15 +5,18 @@ using UnityEngine;
 public class QuartoAbrindoTrigger : MonoBehaviour
 {
     public Animator portaAnimator;
+    private bool jaAbriu = false;
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
+        if (collision.CompareTag("Player") && !jaAbriu)
         {
-            portaAnimator.SetTrigger("QuartoAbrindo");
+            jaAbriu = true;
 
-            // Desativa este gatilho para a animação não rodar duas vezes
-            this.enabled = false;
+            if (portaAnimator != null)
+            {
+                portaAnimator.SetTrigger("QuartoAbrindo");
+            }
         }
     }
 }

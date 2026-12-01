@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: PortaAbrindo
+  m_Name: QuartoAbrindo
   serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
@@ -84,7 +84,7 @@ AnimationClip:
       value: {fileID: 1208040086343421634, guid: c544712de016c4a45b9abb5d24b2ff97, type: 3}
     - time: 1
       value: {fileID: 3888885927669863452, guid: c544712de016c4a45b9abb5d24b2ff97, type: 3}
-    - time: 2
+    - time: 1.8166667
       value: {fileID: 7490263070313451839, guid: c544712de016c4a45b9abb5d24b2ff97, type: 3}
     attribute: m_Sprite
     path: 
@@ -134,7 +134,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 2.0166667
+    m_StopTime: 1.8333334
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0

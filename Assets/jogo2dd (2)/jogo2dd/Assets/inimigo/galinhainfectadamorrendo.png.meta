@@ -252,7 +252,12 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      galinhainfectadamorrendo_0: 5055004538050081198
+      galinhainfectadamorrendo_1: -1066629959492406501
+      galinhainfectadamorrendo_2: -1151569294574224583
+      galinhainfectadamorrendo_3: 63209770744143142
+      galinhainfectadamorrendo_4: -6861354728398525219
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

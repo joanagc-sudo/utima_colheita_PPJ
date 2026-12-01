@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/jogo2dd (2)/jogo2dd/Assets/Scenes/Fase1.unity
     guid: 599b4ef1cf06c9d4f8c5069aa9d88955
+  - enabled: 1
+    path: Assets/jogo2dd (2)/jogo2dd/Assets/Scenes/Fase2.unity
+    guid: 8ae8024c3930ba4479548138cd3bc5d0
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
