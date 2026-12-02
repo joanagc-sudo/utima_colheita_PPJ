@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class ControleAtaqueLanca : MonoBehaviour
@@ -8,12 +7,18 @@ public class ControleAtaqueLanca : MonoBehaviour
     // CHAMADO NO INÍCIO DO GOLPE
     public void ativarLanca()
     {
-        lanca.iniciarAtaque();
+        if (lanca != null)
+        {
+            lanca.iniciarAtaque();
+        }
     }
 
     // CHAMADO NO FINAL DO GOLPE
     public void desativarLanca()
     {
-        lanca.finalizarAtaque();
+        if (lanca != null)
+        {
+            lanca.finalizarAtaque();
+        }
     }
 }

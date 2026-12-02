@@ -1,46 +1,55 @@
 fileFormatVersion: 2
-guid: 094f3d862376d5d45b38ed3d794f8f23
+guid: b89e33d5208ddd648b4a6f414c908ad3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6759886940073347764
-    second: galinhainfectadaatacando_0
+      213: -2809678683800686174
+    second: galinhainfectadaatacando (2)_0
   - first:
-      213: -3884647559684902537
-    second: galinhainfectadaatacando_1
+      213: 6350043867674294821
+    second: galinhainfectadaatacando (2)_1
   - first:
-      213: -5645543261782019521
-    second: galinhainfectadaatacando_2
+      213: -8713284962634103480
+    second: galinhainfectadaatacando (2)_2
   - first:
-      213: -3375060011320422023
-    second: galinhainfectadaatacando_3
+      213: 7162983152836183590
+    second: galinhainfectadaatacando (2)_3
   - first:
-      213: -364591727523397286
-    second: galinhainfectadaatacando_4
+      213: 5121631707171884100
+    second: galinhainfectadaatacando (2)_4
   - first:
-      213: 4719932922488122595
-    second: galinhainfectadaatacando_5
+      213: 2866364813241535223
+    second: galinhainfectadaatacando (2)_5
   - first:
-      213: -4785664444748039999
-    second: galinhainfectadaatacando_6
+      213: -6115321785837680167
+    second: galinhainfectadaatacando (2)_6
   - first:
-      213: -8928727999424286233
-    second: galinhainfectadaatacando_7
+      213: -6346120986468708632
+    second: galinhainfectadaatacando (2)_7
   - first:
-      213: 105221352311072150
-    second: galinhainfectadaatacando_8
+      213: -3867649436204934088
+    second: galinhainfectadaatacando (2)_8
   - first:
-      213: 3368559705534738422
-    second: galinhainfectadaatacando_9
+      213: 3571126035773424785
+    second: galinhainfectadaatacando (2)_9
   - first:
-      213: 4133215365860881656
-    second: galinhainfectadaatacando_10
+      213: -5585711482838746645
+    second: galinhainfectadaatacando (2)_10
   - first:
-      213: 8743430734180884872
-    second: galinhainfectadaatacando_11
+      213: -5483256803887939259
+    second: galinhainfectadaatacando (2)_11
   - first:
-      213: -5380089933296777131
-    second: galinhainfectadaatacando_12
+      213: -6228909388091820669
+    second: galinhainfectadaatacando (2)_12
+  - first:
+      213: -3497305344418462012
+    second: galinhainfectadaatacando (2)_13
+  - first:
+      213: 3264794573061963794
+    second: galinhainfectadaatacando (2)_14
+  - first:
+      213: 5236111208580955916
+    second: galinhainfectadaatacando (2)_15
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -132,43 +141,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: galinhainfectadaatacando_0
+      name: galinhainfectadaatacando (2)_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 273
-        width: 107
-        height: 95
+        x: 29
+        y: 711
+        width: 278
+        height: 247
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -176,20 +159,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4bacfd84b51ffcd50800000000000000
-      internalID: 6759886940073347764
+      spriteID: 2a1b2179f140209d0800000000000000
+      internalID: -2809678683800686174
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: galinhainfectadaatacando_1
+      name: galinhainfectadaatacando (2)_1
       rect:
         serializedVersion: 2
-        x: 138
-        y: 278
-        width: 108
-        height: 84
+        x: 359
+        y: 724
+        width: 282
+        height: 219
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -197,20 +180,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 771b46f40a5f61ac0800000000000000
-      internalID: -3884647559684902537
+      spriteID: 52abfd0f043ef1850800000000000000
+      internalID: 6350043867674294821
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: galinhainfectadaatacando_2
+      name: galinhainfectadaatacando (2)_2
       rect:
         serializedVersion: 2
-        x: 265
-        y: 290
-        width: 115
-        height: 62
+        x: 686
+        y: 758
+        width: 296
+        height: 151
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -218,20 +201,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f32f165905007a1b0800000000000000
-      internalID: -5645543261782019521
+      spriteID: 845017fcd71341780800000000000000
+      internalID: -8713284962634103480
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: galinhainfectadaatacando_6
+      name: galinhainfectadaatacando (2)_7
       rect:
         serializedVersion: 2
-        x: 9
-        y: 154
-        width: 109
-        height: 70
+        x: 27
+        y: 423
+        width: 285
+        height: 157
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -239,20 +222,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1c873940b87e59db0800000000000000
-      internalID: -4785664444748039999
+      spriteID: 8ee81e3069c0ee7a0800000000000000
+      internalID: -6346120986468708632
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: galinhainfectadaatacando_7
+      name: galinhainfectadaatacando (2)_8
       rect:
         serializedVersion: 2
-        x: 138
-        y: 206
-        width: 13
-        height: 13
+        x: 359
+        y: 536
+        width: 34
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -260,20 +243,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7e13b32e039c61480800000000000000
-      internalID: -8928727999424286233
+      spriteID: 83cd3475459535ac0800000000000000
+      internalID: -3867649436204934088
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: galinhainfectadaatacando_8
+      name: galinhainfectadaatacando (2)_9
       rect:
         serializedVersion: 2
-        x: 143
-        y: 154
-        width: 103
-        height: 77
+        x: 372
+        y: 401
+        width: 269
+        height: 201
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -281,20 +264,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 695a94f2342d57100800000000000000
-      internalID: 105221352311072150
+      spriteID: 1948c6a75303f8130800000000000000
+      internalID: 3571126035773424785
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: galinhainfectadaatacando_9
+      name: galinhainfectadaatacando (2)_10
       rect:
         serializedVersion: 2
-        x: 266
-        y: 150
-        width: 108
-        height: 85
+        x: 693
+        y: 391
+        width: 281
+        height: 221
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -302,20 +285,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6ffa71d64378fbe20800000000000000
-      internalID: 3368559705534738422
+      spriteID: be9739f20019b72b0800000000000000
+      internalID: -5585711482838746645
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: galinhainfectadaatacando_12
+      name: galinhainfectadaatacando (2)_15
       rect:
         serializedVersion: 2
-        x: 11
-        y: 20
-        width: 107
-        height: 87
+        x: 29
+        y: 52
+        width: 278
+        height: 227
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -323,8 +306,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 558c03ae5b41655b0800000000000000
-      internalID: -5380089933296777131
+      spriteID: c0fb8efe6676aa840800000000000000
+      internalID: 5236111208580955916
       vertices: []
       indices: 
       edges: []
@@ -332,7 +315,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 9491ff5ffd4b16d4e96ea62a194cb7df
+    spriteID: 86a9d04e5361c4c41874058cf1e82a3e
     internalID: 0
     vertices: []
     indices: 
@@ -340,14 +323,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      galinhainfectadaatacando_0: 6759886940073347764
-      galinhainfectadaatacando_1: -3884647559684902537
-      galinhainfectadaatacando_12: -5380089933296777131
-      galinhainfectadaatacando_2: -5645543261782019521
-      galinhainfectadaatacando_6: -4785664444748039999
-      galinhainfectadaatacando_7: -8928727999424286233
-      galinhainfectadaatacando_8: 105221352311072150
-      galinhainfectadaatacando_9: 3368559705534738422
+      galinhainfectadaatacando (2)_0: -2809678683800686174
+      galinhainfectadaatacando (2)_1: 6350043867674294821
+      galinhainfectadaatacando (2)_10: -5585711482838746645
+      galinhainfectadaatacando (2)_15: 5236111208580955916
+      galinhainfectadaatacando (2)_2: -8713284962634103480
+      galinhainfectadaatacando (2)_7: -6346120986468708632
+      galinhainfectadaatacando (2)_8: -3867649436204934088
+      galinhainfectadaatacando (2)_9: 3571126035773424785
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
