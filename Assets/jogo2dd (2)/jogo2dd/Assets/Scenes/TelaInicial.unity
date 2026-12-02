@@ -1471,6 +1471,7 @@ GameObject:
   - component: {fileID: 1346007687}
   - component: {fileID: 1346007686}
   - component: {fileID: 1346007688}
+  - component: {fileID: 1346007689}
   m_Layer: 0
   m_Name: Musica
   m_TagString: Untagged
@@ -1604,6 +1605,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   musicaFundo: {fileID: 1346007686}
   sliderVolume: {fileID: 86192016}
+--- !u!114 &1346007689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1346007685}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6723d1fa7f690444aaf80ae2f7333a16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  musicaMenuOuCutscene: {fileID: 8300000, guid: ed0cfb788991b3040857c2b7c4f57c56, type: 3}
+  musicaFase1: {fileID: 8300000, guid: 3e37342c1a3253d4abb9516a293d2a74, type: 3}
 --- !u!1 &1469622361
 GameObject:
   m_ObjectHideFlags: 0

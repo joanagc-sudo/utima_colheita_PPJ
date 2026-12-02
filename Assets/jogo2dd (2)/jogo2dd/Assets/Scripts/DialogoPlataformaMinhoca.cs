@@ -5,23 +5,28 @@ using TMPro;
 public class DialogoPlataformaMinhoca : MonoBehaviour
 {
     [Header("Componentes de UI")]
-    public GameObject painelDialogo; 
-    public TMP_Text textoDialogo;   
+    public GameObject painelDialogo;
+    public TMP_Text textoDialogo;
 
     [Header("Falas desta Plataforma")]
     [TextArea(2, 5)]
-    public string[] falas; 
+    public string[] falas;
 
     [Header("Configurações do Player")]
-    public MonoBehaviour scriptMovimentoPlayer; 
+    public MonoBehaviour scriptMovimentoPlayer;
+    [Tooltip("Nome exato do parâmetro no Animator (ex: Speed, Velocidade, Andando)")]
+    public string parametroAnimacao = "Speed";
+    [Tooltip("Marque se o parâmetro no Animator for Bool (verdadeiro/falso) em vez de Float (número)")]
+    public bool parametroEhBool = false;
 
     private int indiceFala = 0;
     private bool digitando = false;
     private bool dialogoAtivo = false;
-    private bool jaAtivou = false; 
+    private bool jaAtivou = false;
 
     private Coroutine efeitoDigitacao;
     private Rigidbody2D rbPlayer;
+    private Animator animPlayer;
 
     void Update()
     {
@@ -38,6 +43,7 @@ public class DialogoPlataformaMinhoca : MonoBehaviour
         {
             jaAtivou = true;
             rbPlayer = collision.GetComponent<Rigidbody2D>();
+            animPlayer = collision.GetComponentInChildren<Animator>();
             IniciarDialogo();
         }
     }
@@ -57,9 +63,18 @@ public class DialogoPlataformaMinhoca : MonoBehaviour
         if (scriptMovimentoPlayer != null)
             scriptMovimentoPlayer.enabled = false;
 
-        // Zera a velocidade para ele parar de deslizar
+        // 3. Zera a velocidade física para ele não deslizar
         if (rbPlayer != null)
-            rbPlayer.velocity = Vector2.zero; 
+            rbPlayer.velocity = Vector2.zero;
+
+        // 4. Força o Animator do player a voltar para a pose parada (Idle)
+        if (animPlayer != null && !string.IsNullOrEmpty(parametroAnimacao))
+        {
+            if (parametroEhBool)
+                animPlayer.SetBool(parametroAnimacao, false);
+            else
+                animPlayer.SetFloat(parametroAnimacao, 0f);
+        }
 
         MostrarFala();
     }
