@@ -14,6 +14,10 @@ public class Controle : MonoBehaviour
     public LayerMask chao;
     public float raioChecagemChao = 0.2f;
 
+    [Header("Impulso")]
+    private bool recebendoImpulso;
+    private Coroutine rotinaImpulso;
+
     private float MoveX;
     private bool noChao;
     private bool direita = true;
@@ -105,10 +109,13 @@ public class Controle : MonoBehaviour
         puloAnterior = ControleMobile.pulo;
 
         // FÍSICA
-        rb.velocity = new Vector2(
-            MoveX * velocidade,
-            rb.velocity.y
-        );
+        if (!recebendoImpulso)
+        {
+            rb.velocity = new Vector2(
+                MoveX * velocidade,
+                rb.velocity.y
+            );
+        }
 
         // IGNORAR COLISÃO AO SUBIR
         int layerChao = LayerMask.NameToLayer("chao");
@@ -147,9 +154,44 @@ public class Controle : MonoBehaviour
         rb.AddForce(Vector2.up * forcaDoPulo);
     }
 
+    // RECEBE IMPULSO DA PLATAFORMA
+    public void AplicarImpulso(float forca, float duracao)
+    {
+        if (rb == null)
+            return;
+
+        if (rotinaImpulso != null)
+            StopCoroutine(rotinaImpulso);
+
+        recebendoImpulso = true;
+
+        rb.velocity = new Vector2(0f, rb.velocity.y);
+
+        rb.AddForce(
+            Vector2.right * forca,
+            ForceMode2D.Impulse
+        );
+
+        rotinaImpulso = StartCoroutine(FinalizarImpulso(duracao));
+
+        Debug.Log("Gina recebeu impulso!");
+    }
+
+    // FINALIZA IMPULSO
+    IEnumerator FinalizarImpulso(float duracao)
+    {
+        yield return new WaitForSeconds(duracao);
+
+        recebendoImpulso = false;
+        rotinaImpulso = null;
+    }
+
     // VIRAR PERSONAGEM
     void viraJogador()
     {
+        if (recebendoImpulso)
+            return;
+
         if (MoveX > 0)
         {
             direita = true;
