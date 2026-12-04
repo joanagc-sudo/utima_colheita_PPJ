@@ -7,13 +7,19 @@ public class Saude : MonoBehaviour
     public bool morto;
     public int saude = 100;
 
+    [Header("Pontos ao derrotar (só inimigos)")]
+    public int pontosAoDerrotar = 20;   // galinha 20 | pré-boss 100 | boss final 200
+
     [Header("Tela de morte")]
-    public GameObject painelMorte;
+    public GameObject painelMorte;      // NÃO pode ser pai dos corações nem do gerenciador
     public TextMeshProUGUI textoMorte;
 
     [Header("Invulnerabilidade (só Player)")]
     public float tempoInvulneravel = 1f;
     private bool invulneravel;
+
+    [Header("Debug")]
+    public bool mostrarLogs = true;
 
     private Animator animator;
     private Rigidbody2D rb;
@@ -40,11 +46,15 @@ public class Saude : MonoBehaviour
         if (morto)
             return;
 
-        // PLAYER: cada golpe = 1 coração
         if (CompareTag("Player"))
         {
             if (invulneravel)
                 return;
+
+            Log("Player levou dano. Origem: veja a pilha abaixo");
+
+            if (GerenciadorPontuacao.instancia != null)
+                GerenciadorPontuacao.instancia.LevarDano();
 
             bool aindaTemVidas = PerderCoracao();
 
@@ -56,7 +66,7 @@ public class Saude : MonoBehaviour
             return;
         }
 
-        // INIMIGOS: saúde normal
+        // Inimigos
         saude -= x;
         Debug.Log(gameObject.name + " Vida: " + saude);
 
@@ -64,8 +74,7 @@ public class Saude : MonoBehaviour
             morrer();
     }
 
-    // DANO INSTANTÂNEO (abismo, espinho...)
-    // DANO INSTANTÂNEO (zona mortal, abismo, espinho mortal)
+    // DANO INSTANTÂNEO (zona mortal)
     public void danoMax()
     {
         if (morto)
@@ -73,10 +82,15 @@ public class Saude : MonoBehaviour
 
         if (CompareTag("Player"))
         {
-            if (GerenciadorVidas.instancia != null)
-                GerenciadorVidas.instancia.ZerarVidas();
+            Log("danoMax chamado no Player (zona mortal?)");
 
-            morrer();
+            if (GerenciadorVidas.Instancia != null)
+                GerenciadorVidas.Instancia.ZerarVidas();
+
+            if (GerenciadorPontuacao.instancia != null)
+                GerenciadorPontuacao.instancia.ZonaMortal();
+
+            morrer(false);
             return;
         }
 
@@ -87,13 +101,15 @@ public class Saude : MonoBehaviour
     // Retorna true se ainda restam corações
     bool PerderCoracao()
     {
-        if (GerenciadorVidas.instancia == null)
+        GerenciadorVidas g = GerenciadorVidas.Instancia;
+
+        if (g == null)
         {
             Debug.LogError("GerenciadorVidas não está na cena!");
-            return true;
+            return false;   // sem gerenciador, a Gina morre (não fica imortal)
         }
 
-        return GerenciadorVidas.instancia.PerderVida();
+        return g.PerderVida();
     }
 
     IEnumerator Invulnerabilidade()
@@ -117,7 +133,7 @@ public class Saude : MonoBehaviour
     }
 
     // MORTE
-    void morrer()
+    void morrer(bool penalizar = true)
     {
         morto = true;
 
@@ -132,11 +148,17 @@ public class Saude : MonoBehaviour
 
         if (CompareTag("Player"))
         {
+            if (penalizar && GerenciadorPontuacao.instancia != null)
+                GerenciadorPontuacao.instancia.Morrer();
+
             mostrarTelaMorte();
             StartCoroutine(reiniciarNoCheckpoint());
         }
         else
         {
+            if (GerenciadorPontuacao.instancia != null)
+                GerenciadorPontuacao.instancia.Adicionar(pontosAoDerrotar);
+
             StartCoroutine(destruirInimigo());
         }
     }
@@ -150,7 +172,7 @@ public class Saude : MonoBehaviour
             textoMorte.text = "VOCÊ MORREU";
     }
 
-    // RENASCIMENTO NO CHECKPOINT (sem corações)
+    // RENASCIMENTO NO CHECKPOINT
     IEnumerator reiniciarNoCheckpoint()
     {
         yield return new WaitForSeconds(2f);
@@ -173,8 +195,8 @@ public class Saude : MonoBehaviour
         morto = false;
 
         // Devolve os corações
-        if (GerenciadorVidas.instancia != null)
-            GerenciadorVidas.instancia.ResetarVidas();
+        if (GerenciadorVidas.Instancia != null)
+            GerenciadorVidas.Instancia.ResetarVidas();
 
         if (animator != null)
         {
@@ -194,12 +216,18 @@ public class Saude : MonoBehaviour
         if (painelMorte != null)
             painelMorte.SetActive(false);
 
-        Debug.Log("GINA RENASCEU!");
+        Log("GINA RENASCEU!");
     }
 
     IEnumerator destruirInimigo()
     {
         yield return new WaitForSeconds(1.5f);
         Destroy(gameObject);
+    }
+
+    void Log(string msg)
+    {
+        if (mostrarLogs)
+            Debug.Log("[Saude:" + gameObject.name + "] " + msg, gameObject);
     }
 }

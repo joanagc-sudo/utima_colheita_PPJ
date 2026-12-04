@@ -14,8 +14,10 @@ public class Checkpoint : MonoBehaviour
     public static bool TemCheckpoint = false;
 
     private bool ativado = false;
+    private bool jaAtivado;
 
-    void Start()
+
+void Start()
     {
         Debug.Log("Checkpoint iniciado!");
 
@@ -56,6 +58,15 @@ public class Checkpoint : MonoBehaviour
             animator.SetTrigger("AtivarCheckpoint");
 
             Debug.Log("ANIMAÇÃO DO CHECKPOINT ATIVADA!");
+        }
+
+        // dentro do OnTriggerEnter2D, depois de verificar o Player:
+        if (!jaAtivado)
+        {
+            jaAtivado = true;
+
+            if (GerenciadorPontuacao.instancia != null)
+                GerenciadorPontuacao.instancia.AtivarCheckpoint();
         }
     }
 }

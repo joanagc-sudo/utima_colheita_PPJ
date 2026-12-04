@@ -33,6 +33,7 @@ public class Controle : MonoBehaviour
     private Rigidbody2D rb;
     private Saude saude;
 
+
     // START
     void Start()
     {
@@ -238,14 +239,11 @@ public class Controle : MonoBehaviour
     {
         if (collision.CompareTag("coins"))
         {
-            if (gcPlayer == null || gcPlayer.coinsText == null)
-            {
-                Debug.LogError("Referência dos pontos não configurada!");
-                return;
-            }
-
             gcPlayer.coins++;
             gcPlayer.coinsText.text = gcPlayer.coins.ToString();
+
+            if (GerenciadorPontuacao.instancia != null)
+                GerenciadorPontuacao.instancia.ColetarItem();   // <-- NOVO (+10)
 
             Destroy(collision.gameObject);
         }
