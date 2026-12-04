@@ -10,8 +10,9 @@ public class CutScene1 : MonoBehaviour
     public Image TelaPreta;
     public TMP_Text Texto;
 
-    // Animação do fazendeiro
-    public AnimacaoFala animacao;
+    // Animações dos personagens
+    public AnimacaoFala animacao; // Fazendeiro
+    public AnimacaoFala animacaoCaseiro; // Caseiro
 
     public string nomeCenaJogo = "SampleScene";
 
@@ -65,7 +66,9 @@ public class CutScene1 : MonoBehaviour
 
     IEnumerator ExecutarCutScene()
     {
+        // Para as animações no início
         animacao.falando = false;
+        animacaoCaseiro.falando = false;
 
         TelaPreta.gameObject.SetActive(true);
         Texto.text = "";
@@ -117,7 +120,16 @@ public class CutScene1 : MonoBehaviour
         digitando = true;
 
         // Define quem está falando
-        animacao.falando = falasFazendeiro[indiceFala];
+        if (falasFazendeiro[indiceFala])
+        {
+            animacao.falando = true;
+            animacaoCaseiro.falando = false;
+        }
+        else
+        {
+            animacao.falando = false;
+            animacaoCaseiro.falando = true;
+        }
 
         Texto.text = "";
 
@@ -130,7 +142,9 @@ public class CutScene1 : MonoBehaviour
 
         digitando = false;
 
+        // Para as animações quando termina a fala
         animacao.falando = false;
+        animacaoCaseiro.falando = false;
 
         efeitoDigitacao = null;
     }
@@ -155,7 +169,9 @@ public class CutScene1 : MonoBehaviour
             Texto.text = falas[indiceFala];
 
             digitando = false;
+
             animacao.falando = false;
+            animacaoCaseiro.falando = false;
         }
         else
         {
@@ -172,6 +188,7 @@ public class CutScene1 : MonoBehaviour
         Debug.Log("Carregando cena: " + nomeCenaJogo);
 
         animacao.falando = false;
+        animacaoCaseiro.falando = false;
 
         SceneManager.LoadScene(nomeCenaJogo);
     }
