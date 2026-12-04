@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 
@@ -32,12 +31,14 @@ public class Controle : MonoBehaviour
 
     private Animator animator;
     private Rigidbody2D rb;
+    private Saude saude;
 
     // START
     void Start()
     {
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
+        saude = GetComponent<Saude>();
 
         // Salva a posição inicial da Gina
         posicaoInicial = transform.position;
@@ -50,6 +51,9 @@ public class Controle : MonoBehaviour
 
         if (terra == null)
             Debug.LogError("Arraste o objeto Terra no Inspector!");
+
+        if (rb != null)
+            rb.constraints |= RigidbodyConstraints2D.FreezeRotation;
 
         gcPlayer = Pontos.gc;
 
@@ -67,17 +71,12 @@ public class Controle : MonoBehaviour
 
         gcPlayer.coins = 0;
         gcPlayer.coinsText.text = "0";
-
-        if (rb != null)
-            rb.constraints |= RigidbodyConstraints2D.FreezeRotation;
     }
 
     // UPDATE
     void Update()
     {
-        Saude vida = GetComponent<Saude>();
-
-        if (vida != null && vida.morto)
+        if (saude != null && saude.morto)
             return;
 
         moveJogador();
@@ -253,17 +252,23 @@ public class Controle : MonoBehaviour
     }
 
     // =================================
-    // SISTEMA UNIVERSAL DE MORTE
+    // DANO E MORTE (passam pelo Saude)
     // =================================
 
+    // Inimigo, tiro: perde 1 coração
+    public void LevarDano()
+    {
+        if (saude != null)
+            saude.dano(1);
+    }
+
+    // Abismo, espinho mortal: perde 1 coração e renasce
     public void Morrer()
     {
-        if (renascendo)
-            return;
-
-        Debug.Log("GINA MORREU!");
-
-        Renascer();
+        if (saude != null)
+            saude.danoMax();
+        else
+            Renascer();
     }
 
     // RENASCER
@@ -302,10 +307,7 @@ public class Controle : MonoBehaviour
 
         // Teletransporta Gina
         rb.position = new Vector2(destino.x, destino.y);
-
         rb.velocity = Vector2.zero;
-
-        // Atualiza posição do personagem
         transform.position = destino;
 
         // Reinicia controles
