@@ -1,7 +1,5 @@
-
 using System.Collections;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using TMPro;
 
 public class Saude : MonoBehaviour
@@ -13,9 +11,14 @@ public class Saude : MonoBehaviour
     public GameObject painelMorte;
     public TextMeshProUGUI textoMorte;
 
+    [Header("Invulnerabilidade (só Player)")]
+    public float tempoInvulneravel = 1f;
+    private bool invulneravel;
+
     private Animator animator;
     private Rigidbody2D rb;
     private Controle controle;
+    private SpriteRenderer sprite;
 
     private Vector3 posicaoInicial;
 
@@ -26,35 +29,91 @@ public class Saude : MonoBehaviour
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
         controle = GetComponent<Controle>();
+        sprite = GetComponentInChildren<SpriteRenderer>();
 
-        // Salva a posição inicial da Gina
         posicaoInicial = transform.position;
     }
 
-    // DANO NORMAL
+    // DANO NORMAL (inimigos, tiros...)
     public void dano(int x)
     {
         if (morto)
             return;
 
-        saude -= x;
+        // PLAYER: cada golpe = 1 coração
+        if (CompareTag("Player"))
+        {
+            if (invulneravel)
+                return;
 
+            bool aindaTemVidas = PerderCoracao();
+
+            if (aindaTemVidas)
+                StartCoroutine(Invulnerabilidade());
+            else
+                morrer();
+
+            return;
+        }
+
+        // INIMIGOS: saúde normal
+        saude -= x;
         Debug.Log(gameObject.name + " Vida: " + saude);
 
         if (saude <= 0)
-        {
             morrer();
-        }
     }
 
-    // DANO INSTANTÂNEO
+    // DANO INSTANTÂNEO (abismo, espinho...)
+    // DANO INSTANTÂNEO (zona mortal, abismo, espinho mortal)
     public void danoMax()
     {
         if (morto)
             return;
 
+        if (CompareTag("Player"))
+        {
+            if (GerenciadorVidas.instancia != null)
+                GerenciadorVidas.instancia.ZerarVidas();
+
+            morrer();
+            return;
+        }
+
         saude = 0;
         morrer();
+    }
+
+    // Retorna true se ainda restam corações
+    bool PerderCoracao()
+    {
+        if (GerenciadorVidas.instancia == null)
+        {
+            Debug.LogError("GerenciadorVidas não está na cena!");
+            return true;
+        }
+
+        return GerenciadorVidas.instancia.PerderVida();
+    }
+
+    IEnumerator Invulnerabilidade()
+    {
+        invulneravel = true;
+
+        float tempo = 0f;
+        while (tempo < tempoInvulneravel)
+        {
+            if (sprite != null)
+                sprite.enabled = !sprite.enabled;
+
+            yield return new WaitForSeconds(0.1f);
+            tempo += 0.1f;
+        }
+
+        if (sprite != null)
+            sprite.enabled = true;
+
+        invulneravel = false;
     }
 
     // MORTE
@@ -68,17 +127,12 @@ public class Saude : MonoBehaviour
             rb.simulated = false;
         }
 
-        // ANIMAÇÃO
         if (animator != null)
-        {
             animator.SetTrigger("Morte");
-        }
 
-        // PLAYER
         if (CompareTag("Player"))
         {
             mostrarTelaMorte();
-
             StartCoroutine(reiniciarNoCheckpoint());
         }
         else
@@ -87,7 +141,6 @@ public class Saude : MonoBehaviour
         }
     }
 
-    // TELA DE MORTE
     void mostrarTelaMorte()
     {
         if (painelMorte != null)
@@ -97,24 +150,15 @@ public class Saude : MonoBehaviour
             textoMorte.text = "VOCÊ MORREU";
     }
 
-    // RENASCIMENTO NO CHECKPOINT
-
+    // RENASCIMENTO NO CHECKPOINT (sem corações)
     IEnumerator reiniciarNoCheckpoint()
     {
         yield return new WaitForSeconds(2f);
 
-        Vector3 destino;
+        Vector3 destino = Checkpoint.TemCheckpoint
+            ? Checkpoint.PosicaoRespawn
+            : posicaoInicial;
 
-        if (Checkpoint.TemCheckpoint)
-        {
-            destino = Checkpoint.PosicaoRespawn;
-        }
-        else
-        {
-            destino = posicaoInicial;
-        }
-
-        // Reposiciona Gina
         if (rb != null)
         {
             rb.simulated = true;
@@ -125,43 +169,37 @@ public class Saude : MonoBehaviour
 
         transform.position = destino;
 
-        // Recupera a vida
         saude = 100;
         morto = false;
 
-        // REINICIA A ANIMAÇÃO
+        // Devolve os corações
+        if (GerenciadorVidas.instancia != null)
+            GerenciadorVidas.instancia.ResetarVidas();
+
         if (animator != null)
         {
             animator.Rebind();
             animator.Update(0f);
-
             animator.ResetTrigger("Morte");
-
             animator.Play("Idle", 0, 0f);
             animator.Update(0f);
         }
 
-        // Reinicia controles
         if (controle != null)
-        {
             controle.enabled = true;
-        }
 
-        // Esconde painel de morte
+        if (sprite != null)
+            sprite.enabled = true;
+
         if (painelMorte != null)
-        {
             painelMorte.SetActive(false);
-        }
 
-        Debug.Log("GINA RENASCEU E A ANIMAÇÃO FOI REINICIADA!");
+        Debug.Log("GINA RENASCEU!");
     }
 
-
-    // DESTRUIR INIMIGO
     IEnumerator destruirInimigo()
     {
         yield return new WaitForSeconds(1.5f);
-
         Destroy(gameObject);
     }
 }
