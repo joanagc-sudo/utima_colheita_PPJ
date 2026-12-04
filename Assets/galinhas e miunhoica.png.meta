@@ -1,0 +1,1095 @@
+fileFormatVersion: 2
+guid: 94fc2c7cddb1a5642a3e4c4e12df255a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1773942091028339576
+    second: galinhas e miunhoica_0
+  - first:
+      213: 5674254660288478258
+    second: galinhas e miunhoica_1
+  - first:
+      213: -1698757837409891635
+    second: galinhas e miunhoica_2
+  - first:
+      213: 8386504367001024245
+    second: galinhas e miunhoica_3
+  - first:
+      213: 1029504375963666486
+    second: galinhas e miunhoica_4
+  - first:
+      213: -7977647820441992055
+    second: galinhas e miunhoica_5
+  - first:
+      213: 968110970475453689
+    second: galinhas e miunhoica_6
+  - first:
+      213: 1916740483985858360
+    second: galinhas e miunhoica_7
+  - first:
+      213: 560742265995270715
+    second: galinhas e miunhoica_8
+  - first:
+      213: 3482126370425486286
+    second: galinhas e miunhoica_9
+  - first:
+      213: -1859147765754965582
+    second: galinhas e miunhoica_10
+  - first:
+      213: -7299242578358516201
+    second: galinhas e miunhoica_11
+  - first:
+      213: 2765518890942987518
+    second: galinhas e miunhoica_12
+  - first:
+      213: 1813954103160328284
+    second: galinhas e miunhoica_13
+  - first:
+      213: 8309828565239135165
+    second: galinhas e miunhoica_14
+  - first:
+      213: 3360344150851239449
+    second: galinhas e miunhoica_15
+  - first:
+      213: -4089384580541675938
+    second: galinhas e miunhoica_16
+  - first:
+      213: 1238548826956382653
+    second: galinhas e miunhoica_17
+  - first:
+      213: -1401352330883297389
+    second: galinhas e miunhoica_18
+  - first:
+      213: -5594409383788671585
+    second: galinhas e miunhoica_19
+  - first:
+      213: -6317264907202514745
+    second: galinhas e miunhoica_20
+  - first:
+      213: -7437468930340379787
+    second: galinhas e miunhoica_21
+  - first:
+      213: -7643407505532353775
+    second: galinhas e miunhoica_22
+  - first:
+      213: 8855998909050151501
+    second: galinhas e miunhoica_23
+  - first:
+      213: -882668090242056856
+    second: galinhas e miunhoica_24
+  - first:
+      213: 8141697904904454724
+    second: galinhas e miunhoica_25
+  - first:
+      213: -1860931868852713770
+    second: galinhas e miunhoica_26
+  - first:
+      213: -4598818993946879964
+    second: galinhas e miunhoica_27
+  - first:
+      213: 8431484818551505677
+    second: galinhas e miunhoica_28
+  - first:
+      213: -2276518099809901128
+    second: galinhas e miunhoica_29
+  - first:
+      213: -6351359026080520862
+    second: galinhas e miunhoica_30
+  - first:
+      213: 4553444034385148098
+    second: galinhas e miunhoica_31
+  - first:
+      213: 6166052380953325100
+    second: galinhas e miunhoica_32
+  - first:
+      213: 9000551184618172244
+    second: galinhas e miunhoica_33
+  - first:
+      213: -2723301685244215671
+    second: galinhas e miunhoica_34
+  - first:
+      213: -5148474307366907198
+    second: galinhas e miunhoica_35
+  - first:
+      213: 820565809326556860
+    second: galinhas e miunhoica_36
+  - first:
+      213: -3744267292378865494
+    second: galinhas e miunhoica_37
+  - first:
+      213: -8861568855595747317
+    second: galinhas e miunhoica_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: galinhanormal1
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 849
+        width: 166
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88464242111b167e0800000000000000
+      internalID: -1773942091028339576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal2
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 857
+        width: 166
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c799fcc800fbe40800000000000000
+      internalID: 5674254660288478258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal3
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 857
+        width: 193
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcac5cd4fbccc68e0800000000000000
+      internalID: -1698757837409891635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal8
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 850
+        width: 111
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6bb56c949d26470800000000000000
+      internalID: 8386504367001024245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_4
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 994
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638460086c8894e00800000000000000
+      internalID: 1029504375963666486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_5
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 979
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984c26f1393b94190800000000000000
+      internalID: -7977647820441992055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal4
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 849
+        width: 130
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc19526ccb6f6d00800000000000000
+      internalID: 968110970475453689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal5
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 844
+        width: 201
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f569a9051a99a10800000000000000
+      internalID: 1916740483985858360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_8
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 916
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a1237be1828c700800000000000000
+      internalID: 560742265995270715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_9
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 905
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb3b3c1c7ff25030800000000000000
+      internalID: 3482126370425486286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal6
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 843
+        width: 143
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1d63d05faf236e0800000000000000
+      internalID: -1859147765754965582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal7
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 844
+        width: 136
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716c88b4c81e3ba90800000000000000
+      internalID: -7299242578358516201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_12
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 889
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcf94a67c8116620800000000000000
+      internalID: 2765518890942987518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_13
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 844
+        width: 69
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50dbb565a57c2910800000000000000
+      internalID: 1813954103160328284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_14
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 850
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbf87f7d01725370800000000000000
+      internalID: 8309828565239135165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_15
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 849
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ebc8a833752ae20800000000000000
+      internalID: 3360344150851239449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal9
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 527
+        width: 163
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e568ad6f3669f37c0800000000000000
+      internalID: -4089384580541675938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal10
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 527
+        width: 148
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db146b39895303110800000000000000
+      internalID: 1238548826956382653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal12
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 525
+        width: 130
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f0980da756d8ce0800000000000000
+      internalID: -1401352330883297389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal13
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 527
+        width: 127
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d0a2f4e4aac52b0800000000000000
+      internalID: -5594409383788671585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal14
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 527
+        width: 137
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0372689019458a0800000000000000
+      internalID: -6317264907202514745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal15
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 527
+        width: 136
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573ae0bc96dc8c890800000000000000
+      internalID: -7437468930340379787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal16
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 527
+        width: 136
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1138037ce592de590800000000000000
+      internalID: -7643407505532353775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal17
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 520
+        width: 151
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d426e213614d6ea70800000000000000
+      internalID: 8855998909050151501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal18
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 209
+        width: 131
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dbc8a6c0220c3f0800000000000000
+      internalID: -882668090242056856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal19
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 214
+        width: 126
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4424f52ab1f1df070800000000000000
+      internalID: 8141697904904454724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhanormal20
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 209
+        width: 123
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d684dd2354ac26e0800000000000000
+      internalID: -1860931868852713770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_27
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 247
+        width: 104
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4281a779d76bd20c0800000000000000
+      internalID: -4598818993946879964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_28
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 252
+        width: 108
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d038cd245c6a20570800000000000000
+      internalID: 8431484818551505677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_29
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 244
+        width: 69
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5651889de2860e0800000000000000
+      internalID: -2276518099809901128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_30
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 280
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265ef71ed907bd7a0800000000000000
+      internalID: -6351359026080520862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_31
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 244
+        width: 115
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8f52e5935113f30800000000000000
+      internalID: 4553444034385148098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_32
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 232
+        width: 106
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2eac29a8f7329550800000000000000
+      internalID: 6166052380953325100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_33
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 244
+        width: 80
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f23ed8d9168ec70800000000000000
+      internalID: 9000551184618172244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_34
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 248
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ebbc2cb83e43ad0800000000000000
+      internalID: -2723301685244215671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_35
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 297
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c29b2e25e1fc88b0800000000000000
+      internalID: -5148474307366907198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_36
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 252
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb68dbb814c336b00800000000000000
+      internalID: 820565809326556860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_37
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 239
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0e4ad4cb0b90cc0800000000000000
+      internalID: -3744267292378865494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: galinhas e miunhoica_38
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 253
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08fc819312650580800000000000000
+      internalID: -8861568855595747317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 46869f86abf5a6a40ada3b1f49e5a9c5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      galinhanormal1: -1773942091028339576
+      galinhanormal10: 1238548826956382653
+      galinhanormal12: -1401352330883297389
+      galinhanormal13: -5594409383788671585
+      galinhanormal14: -6317264907202514745
+      galinhanormal15: -7437468930340379787
+      galinhanormal16: -7643407505532353775
+      galinhanormal17: 8855998909050151501
+      galinhanormal18: -882668090242056856
+      galinhanormal19: 8141697904904454724
+      galinhanormal2: 5674254660288478258
+      galinhanormal20: -1860931868852713770
+      galinhanormal3: -1698757837409891635
+      galinhanormal4: 968110970475453689
+      galinhanormal5: 1916740483985858360
+      galinhanormal6: -1859147765754965582
+      galinhanormal7: -7299242578358516201
+      galinhanormal8: 8386504367001024245
+      galinhanormal9: -4089384580541675938
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
