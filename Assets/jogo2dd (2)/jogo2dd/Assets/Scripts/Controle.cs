@@ -1,6 +1,5 @@
+
 using System.Collections;
-using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 
 public class Controle : MonoBehaviour
@@ -24,6 +23,10 @@ public class Controle : MonoBehaviour
     private bool puloAnterior;
     private bool tiroAnterior;
 
+    [Header("Renascimento")]
+    private Vector3 posicaoInicial;
+    private bool renascendo = false;
+
     public int coins;
     private Pontos gcPlayer;
 
@@ -35,6 +38,9 @@ public class Controle : MonoBehaviour
     {
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
+
+        // Salva a posição inicial da Gina
+        posicaoInicial = transform.position;
 
         if (animator == null)
             Debug.LogError("Falta Animator no personagem!");
@@ -69,10 +75,14 @@ public class Controle : MonoBehaviour
     // UPDATE
     void Update()
     {
+        Saude vida = GetComponent<Saude>();
+
+        if (vida != null && vida.morto)
+            return;
+
         moveJogador();
         viraJogador();
 
-        // ATAQUE - APENAS ANIMAÇÃO
         if (Input.GetKeyDown(KeyCode.LeftShift) ||
             (ControleMobile.tiro && !tiroAnterior))
         {
@@ -85,6 +95,9 @@ public class Controle : MonoBehaviour
     // MOVIMENTO DO JOGADOR
     void moveJogador()
     {
+        if (terra == null || rb == null)
+            return;
+
         noChao = Physics2D.OverlapCircle(
             terra.position,
             raioChecagemChao,
@@ -123,29 +136,25 @@ public class Controle : MonoBehaviour
         if (layerChao != -1)
         {
             Physics2D.IgnoreLayerCollision(
-                this.gameObject.layer,
+                gameObject.layer,
                 layerChao,
-                (rb.velocity.y > 0.0f)
+                rb.velocity.y > 0f
             );
         }
 
         // ANIMAÇÕES
-        animator.SetBool("NoChao", noChao);
-
-        if (MoveX != 0)
+        if (animator != null)
         {
-            animator.SetBool("Correndo", true);
-        }
-        else
-        {
-            animator.SetBool("Correndo", false);
+            animator.SetBool("NoChao", noChao);
+            animator.SetBool("Correndo", MoveX != 0);
         }
     }
 
-    // ATAQUE / ANIMAÇÃO
+    // ATAQUE
     void ataca()
     {
-        animator.SetTrigger("Ataque");
+        if (animator != null)
+            animator.SetTrigger("Ataque");
     }
 
     // PULO
@@ -154,10 +163,10 @@ public class Controle : MonoBehaviour
         rb.AddForce(Vector2.up * forcaDoPulo);
     }
 
-    // RECEBE IMPULSO DA PLATAFORMA
+    // IMPULSO DA PLATAFORMA
     public void AplicarImpulso(float forca, float duracao)
     {
-        if (rb == null)
+        if (rb == null || renascendo)
             return;
 
         if (rotinaImpulso != null)
@@ -172,12 +181,13 @@ public class Controle : MonoBehaviour
             ForceMode2D.Impulse
         );
 
-        rotinaImpulso = StartCoroutine(FinalizarImpulso(duracao));
+        rotinaImpulso = StartCoroutine(
+            FinalizarImpulso(duracao)
+        );
 
         Debug.Log("Gina recebeu impulso!");
     }
 
-    // FINALIZA IMPULSO
     IEnumerator FinalizarImpulso(float duracao)
     {
         yield return new WaitForSeconds(duracao);
@@ -193,13 +203,9 @@ public class Controle : MonoBehaviour
             return;
 
         if (MoveX > 0)
-        {
             direita = true;
-        }
         else if (MoveX < 0)
-        {
             direita = false;
-        }
 
         Vector2 escala = transform.localScale;
 
@@ -228,6 +234,97 @@ public class Controle : MonoBehaviour
         }
     }
 
+    // COLETAR MOEDAS
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("coins"))
+        {
+            if (gcPlayer == null || gcPlayer.coinsText == null)
+            {
+                Debug.LogError("Referência dos pontos não configurada!");
+                return;
+            }
+
+            gcPlayer.coins++;
+            gcPlayer.coinsText.text = gcPlayer.coins.ToString();
+
+            Destroy(collision.gameObject);
+        }
+    }
+
+    // =================================
+    // SISTEMA UNIVERSAL DE MORTE
+    // =================================
+
+    public void Morrer()
+    {
+        if (renascendo)
+            return;
+
+        Debug.Log("GINA MORREU!");
+
+        Renascer();
+    }
+
+    // RENASCER
+    public void Renascer()
+    {
+        if (rb == null)
+            return;
+
+        renascendo = true;
+
+        // Cancela impulso
+        if (rotinaImpulso != null)
+        {
+            StopCoroutine(rotinaImpulso);
+            rotinaImpulso = null;
+        }
+
+        recebendoImpulso = false;
+
+        // Para a física
+        rb.velocity = Vector2.zero;
+
+        // Escolhe o último checkpoint ou posição inicial
+        Vector3 destino;
+
+        if (Checkpoint.TemCheckpoint)
+        {
+            destino = Checkpoint.PosicaoRespawn;
+            Debug.Log("Renascendo no último checkpoint!");
+        }
+        else
+        {
+            destino = posicaoInicial;
+            Debug.Log("Renascendo na posição inicial!");
+        }
+
+        // Teletransporta Gina
+        rb.position = new Vector2(destino.x, destino.y);
+
+        rb.velocity = Vector2.zero;
+
+        // Atualiza posição do personagem
+        transform.position = destino;
+
+        // Reinicia controles
+        MoveX = 0;
+        puloAnterior = false;
+        tiroAnterior = false;
+
+        // Atualiza animações
+        if (animator != null)
+        {
+            animator.SetBool("Correndo", false);
+            animator.SetBool("NoChao", false);
+        }
+
+        renascendo = false;
+
+        Debug.Log("GINA RENASCEU!");
+    }
+
     // DESENHA ESFERA NOS PÉS
     void OnDrawGizmosSelected()
     {
@@ -239,26 +336,6 @@ public class Controle : MonoBehaviour
                 terra.position,
                 raioChecagemChao
             );
-        }
-    }
-
-    // COLETAR MOEDAS
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.CompareTag("coins"))
-        {
-            if (gcPlayer == null || gcPlayer.coinsText == null)
-            {
-                Debug.LogError(
-                    "Referência dos pontos ou do texto não configurada!"
-                );
-                return;
-            }
-
-            gcPlayer.coins++;
-            gcPlayer.coinsText.text = gcPlayer.coins.ToString();
-
-            Destroy(collision.gameObject);
         }
     }
 }

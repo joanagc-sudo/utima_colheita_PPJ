@@ -1,5 +1,5 @@
+
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
@@ -14,12 +14,21 @@ public class Saude : MonoBehaviour
     public TextMeshProUGUI textoMorte;
 
     private Animator animator;
+    private Rigidbody2D rb;
+    private Controle controle;
 
-    // START
+    private Vector3 posicaoInicial;
+
     void Start()
     {
         morto = false;
+
         animator = GetComponent<Animator>();
+        rb = GetComponent<Rigidbody2D>();
+        controle = GetComponent<Controle>();
+
+        // Salva a posição inicial da Gina
+        posicaoInicial = transform.position;
     }
 
     // DANO NORMAL
@@ -45,7 +54,6 @@ public class Saude : MonoBehaviour
             return;
 
         saude = 0;
-
         morrer();
     }
 
@@ -54,12 +62,10 @@ public class Saude : MonoBehaviour
     {
         morto = true;
 
-        // PARA MOVIMENTO
-        Rigidbody2D rb = GetComponent<Rigidbody2D>();
-
         if (rb != null)
         {
             rb.velocity = Vector2.zero;
+            rb.simulated = false;
         }
 
         // ANIMAÇÃO
@@ -73,11 +79,10 @@ public class Saude : MonoBehaviour
         {
             mostrarTelaMorte();
 
-            StartCoroutine(reiniciarFase());
+            StartCoroutine(reiniciarNoCheckpoint());
         }
         else
         {
-            // INIMIGO
             StartCoroutine(destruirInimigo());
         }
     }
@@ -86,27 +91,73 @@ public class Saude : MonoBehaviour
     void mostrarTelaMorte()
     {
         if (painelMorte != null)
-        {
             painelMorte.SetActive(true);
-        }
 
         if (textoMorte != null)
-        {
             textoMorte.text = "VOCÊ MORREU";
-        }
     }
 
-    // REINICIA FASE
-    IEnumerator reiniciarFase()
+    // RENASCIMENTO NO CHECKPOINT
+
+    IEnumerator reiniciarNoCheckpoint()
     {
         yield return new WaitForSeconds(2f);
 
-        SceneManager.LoadScene(
-            SceneManager.GetActiveScene().buildIndex
-        );
+        Vector3 destino;
+
+        if (Checkpoint.TemCheckpoint)
+        {
+            destino = Checkpoint.PosicaoRespawn;
+        }
+        else
+        {
+            destino = posicaoInicial;
+        }
+
+        // Reposiciona Gina
+        if (rb != null)
+        {
+            rb.simulated = true;
+            rb.position = new Vector2(destino.x, destino.y);
+            rb.velocity = Vector2.zero;
+            rb.angularVelocity = 0f;
+        }
+
+        transform.position = destino;
+
+        // Recupera a vida
+        saude = 100;
+        morto = false;
+
+        // REINICIA A ANIMAÇÃO
+        if (animator != null)
+        {
+            animator.Rebind();
+            animator.Update(0f);
+
+            animator.ResetTrigger("Morte");
+
+            animator.Play("Idle", 0, 0f);
+            animator.Update(0f);
+        }
+
+        // Reinicia controles
+        if (controle != null)
+        {
+            controle.enabled = true;
+        }
+
+        // Esconde painel de morte
+        if (painelMorte != null)
+        {
+            painelMorte.SetActive(false);
+        }
+
+        Debug.Log("GINA RENASCEU E A ANIMAÇÃO FOI REINICIADA!");
     }
 
-    // DESTROI INIMIGO
+
+    // DESTRUIR INIMIGO
     IEnumerator destruirInimigo()
     {
         yield return new WaitForSeconds(1.5f);
