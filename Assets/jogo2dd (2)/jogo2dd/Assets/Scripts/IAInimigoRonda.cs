@@ -33,10 +33,20 @@ public class NewBehaviourScript : MonoBehaviour
         inimigoTransform = inimigo.transform;
 
         sr = inimigo.GetComponent<SpriteRenderer>();
-        animator = inimigo.GetComponent<Animator>();
         saude = inimigo.GetComponent<Saude>();
-    }
 
+        // Procura o Animator no próprio objeto, no pai e nos filhos
+        animator = inimigo.GetComponent<Animator>();
+        if (animator == null)
+            animator = inimigo.GetComponentInParent<Animator>();
+        if (animator == null)
+            animator = GetComponentInChildren<Animator>();
+
+        if (animator == null)
+            Debug.LogError("Animator não encontrado em " + gameObject.name, gameObject);
+        if (saude == null)
+            Debug.LogError("Saude não encontrado em " + inimigo.name, inimigo);
+    }
     void Update()
     {
         if (saude == null || saude.morto)
