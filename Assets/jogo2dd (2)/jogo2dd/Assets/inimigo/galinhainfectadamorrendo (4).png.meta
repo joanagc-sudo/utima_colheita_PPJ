@@ -141,12 +141,12 @@ TextureImporter:
       name: galinhainfectadamorrendo (4)_0
       rect:
         serializedVersion: 2
-        x: 41
+        x: 39
         y: 739
         width: 267
         height: 272
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -162,12 +162,12 @@ TextureImporter:
       name: galinhainfectadamorrendo (4)_1
       rect:
         serializedVersion: 2
-        x: 388
-        y: 769
+        x: 389
+        y: 779
         width: 274
-        height: 213
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 203
+      alignment: 9
+      pivot: {x: 0.50946176, y: 0.57662886}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -184,11 +184,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 6
-        y: 441
+        y: 454
         width: 334
-        height: 168
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5038809, y: 0.7839512}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -204,12 +204,12 @@ TextureImporter:
       name: galinhainfectadamorrendo (4)_3
       rect:
         serializedVersion: 2
-        x: 360
-        y: 449
+        x: 361
+        y: 459
         width: 330
-        height: 152
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5117842, y: 0.8721967}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -226,11 +226,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 25
-        y: 113
+        y: 121
         width: 298
-        height: 125
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 117
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -245,7 +245,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a983e6881411f4a458a8dae490c824ee
     internalID: 0
     vertices: []
     indices: 

@@ -18,6 +18,17 @@ public class Saude : MonoBehaviour
     public float tempoInvulneravel = 1f;
     private bool invulneravel;
 
+    [Header("Sons")]
+    public AudioClip somMorte;
+    [Range(0f, 1f)] public float volumeMorte = 1f;
+
+    // Player: som ao perder um coração | Inimigo: som de acerto do golpe
+    public AudioClip somDano;
+    [Range(0f, 1f)] public float volumeDano = 1f;
+
+    public AudioClip somRenascer;       // só Player
+    [Range(0f, 1f)] public float volumeRenascer = 1f;
+
     [Header("Debug")]
     public bool mostrarLogs = true;
 
@@ -33,6 +44,9 @@ public class Saude : MonoBehaviour
         morto = false;
 
         animator = GetComponent<Animator>();
+        if (animator == null)
+            animator = GetComponentInChildren<Animator>();
+
         rb = GetComponent<Rigidbody2D>();
         controle = GetComponent<Controle>();
         sprite = GetComponentInChildren<SpriteRenderer>();
@@ -51,7 +65,7 @@ public class Saude : MonoBehaviour
             if (invulneravel)
                 return;
 
-            Log("Player levou dano. Origem: veja a pilha abaixo");
+            Log("Player levou dano.");
 
             if (GerenciadorPontuacao.instancia != null)
                 GerenciadorPontuacao.instancia.LevarDano();
@@ -59,9 +73,14 @@ public class Saude : MonoBehaviour
             bool aindaTemVidas = PerderCoracao();
 
             if (aindaTemVidas)
+            {
+                TocarSom(somDano, volumeDano);
                 StartCoroutine(Invulnerabilidade());
+            }
             else
+            {
                 morrer();
+            }
 
             return;
         }
@@ -71,7 +90,15 @@ public class Saude : MonoBehaviour
         Debug.Log(gameObject.name + " Vida: " + saude);
 
         if (saude <= 0)
+        {
+            // Golpe final: toca só o som de morte (dentro de morrer)
             morrer();
+        }
+        else
+        {
+            // Som de acerto (golpe atingiu o inimigo mas ele sobreviveu)
+            TocarSom(somDano, volumeDano);
+        }
     }
 
     // DANO INSTANTÂNEO (zona mortal)
@@ -146,6 +173,9 @@ public class Saude : MonoBehaviour
         if (animator != null)
             animator.SetTrigger("Morte");
 
+        // SOM DE MORTE
+        TocarSom(somMorte, volumeMorte);
+
         if (CompareTag("Player"))
         {
             if (penalizar && GerenciadorPontuacao.instancia != null)
@@ -216,6 +246,8 @@ public class Saude : MonoBehaviour
         if (painelMorte != null)
             painelMorte.SetActive(false);
 
+        TocarSom(somRenascer, volumeRenascer);
+
         Log("GINA RENASCEU!");
     }
 
@@ -223,6 +255,19 @@ public class Saude : MonoBehaviour
     {
         yield return new WaitForSeconds(1.5f);
         Destroy(gameObject);
+    }
+
+    // Toca um som na posição da câmera (não é cortado se o objeto for destruído)
+    void TocarSom(AudioClip clip, float volume)
+    {
+        if (clip == null)
+            return;
+
+        Vector3 pos = Camera.main != null
+            ? Camera.main.transform.position
+            : transform.position;
+
+        AudioSource.PlayClipAtPoint(clip, pos, volume);
     }
 
     void Log(string msg)

@@ -1747,7 +1747,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1, y: 2.4}
+    oldSize: {x: 2.1, y: 2.35}
     newSize: {x: 18.32, y: 15.02}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1773,6 +1773,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!212 &70938051
 SpriteRenderer:
@@ -11582,6 +11588,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!114 &553891608
 MonoBehaviour:
@@ -13496,7 +13508,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 12.061035, y: -17.22583}
+  m_AnchoredPosition: {x: 12.061035, y: -17.22586}
   m_SizeDelta: {x: -1387.787, y: -939.81}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &646665586
@@ -14931,7 +14943,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1, y: 2.4}
+    oldSize: {x: 2.1, y: 2.35}
     newSize: {x: 18.32, y: 15.02}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -14957,6 +14969,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!212 &751104173
 SpriteRenderer:
@@ -15119,6 +15137,135 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5782027958452118899, guid: 8d40a3f835cd84544b54e87e8146accf, type: 3}
   m_PrefabInstance: {fileID: 604574817}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &770251224
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 770251226}
+  - component: {fileID: 770251225}
+  m_Layer: 0
+  m_Name: Audio Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &770251225
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 770251224}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 859d9e3520c5bc046824604e12822cd8, type: 3}
+  m_Resource: {fileID: 8300000, guid: 859d9e3520c5bc046824604e12822cd8, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.5
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &770251226
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 770251224}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 50.684288, y: 11.008754, z: -0.10672437}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &772889836
 GameObject:
   m_ObjectHideFlags: 0
@@ -17516,7 +17663,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1, y: 2.4}
+    oldSize: {x: 2.1, y: 2.35}
     newSize: {x: 18.32, y: 15.02}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -17542,6 +17689,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!212 &864199174
 SpriteRenderer:
@@ -18669,6 +18822,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!114 &943575341
 MonoBehaviour:
@@ -20250,7 +20409,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1, y: 2.4}
+    oldSize: {x: 2.1, y: 2.35}
     newSize: {x: 18.32, y: 15.02}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -20276,6 +20435,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!212 &989494673
 SpriteRenderer:
@@ -22639,6 +22804,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!114 &1123163116
 MonoBehaviour:
@@ -24538,6 +24709,12 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   raioChecagemChao: 0.2
+  somPulo: {fileID: 8300000, guid: f7e489032c2380940b5d8d469eb42c12, type: 3}
+  somAtaque: {fileID: 8300000, guid: 580a4c0578dc75541932f82d6784965c, type: 3}
+  somColetar: {fileID: 8300000, guid: acde331d093658047bac141c6317ea9b, type: 3}
+  somImpulso: {fileID: 0}
+  somRenascer: {fileID: 0}
+  volumeSons: 1
   coins: 0
 --- !u!95 &1263270414
 Animator:
@@ -24579,6 +24756,12 @@ MonoBehaviour:
   painelMorte: {fileID: 2075173487}
   textoMorte: {fileID: 344205233}
   tempoInvulneravel: 1
+  somMorte: {fileID: 8300000, guid: 92c7864f327ea9842b9c26fcdd4dfffd, type: 3}
+  volumeMorte: 1
+  somDano: {fileID: 8300000, guid: 0d59da3492b894744aec26864789f151, type: 3}
+  volumeDano: 1
+  somRenascer: {fileID: 8300000, guid: 903ae94db7595d34da780453f4932a41, type: 3}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!114 &1263270416
 MonoBehaviour:
@@ -25134,6 +25317,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!114 &1293729302
 MonoBehaviour:
@@ -31963,6 +32152,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!114 &1644024531
 MonoBehaviour:
@@ -32357,6 +32552,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!114 &1664574832
 MonoBehaviour:
@@ -39597,7 +39798,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1, y: 2.4}
+    oldSize: {x: 2.1, y: 2.35}
     newSize: {x: 18.32, y: 15.02}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -39623,6 +39824,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!212 &2034737483
 SpriteRenderer:
@@ -41142,7 +41349,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.1, y: 2.4}
+    oldSize: {x: 2.1, y: 2.35}
     newSize: {x: 18.32, y: 15.02}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -41168,6 +41375,12 @@ MonoBehaviour:
   painelMorte: {fileID: 0}
   textoMorte: {fileID: 0}
   tempoInvulneravel: 1
+  somMorte: {fileID: 0}
+  volumeMorte: 1
+  somDano: {fileID: 0}
+  volumeDano: 1
+  somRenascer: {fileID: 0}
+  volumeRenascer: 1
   mostrarLogs: 1
 --- !u!212 &2098059978
 SpriteRenderer:
@@ -42569,3 +42782,4 @@ SceneRoots:
   - {fileID: 1664574833}
   - {fileID: 8885502916238142856}
   - {fileID: 804087134}
+  - {fileID: 770251226}

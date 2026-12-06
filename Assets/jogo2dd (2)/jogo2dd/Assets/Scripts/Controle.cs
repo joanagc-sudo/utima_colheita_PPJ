@@ -12,6 +12,14 @@ public class Controle : MonoBehaviour
     public LayerMask chao;
     public float raioChecagemChao = 0.2f;
 
+    [Header("Sons")]
+    public AudioClip somPulo;
+    public AudioClip somAtaque;
+    public AudioClip somColetar;
+    public AudioClip somImpulso;
+    public AudioClip somRenascer;
+    [Range(0f, 1f)] public float volumeSons = 1f;
+
     [Header("Impulso")]
     private bool recebendoImpulso;
     private Coroutine rotinaImpulso;
@@ -32,7 +40,7 @@ public class Controle : MonoBehaviour
     private Animator animator;
     private Rigidbody2D rb;
     private Saude saude;
-
+    private AudioSource fonteSom;
 
     // START
     void Start()
@@ -40,6 +48,15 @@ public class Controle : MonoBehaviour
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
         saude = GetComponent<Saude>();
+
+        // AudioSource próprio para os efeitos (criado sozinho se não existir)
+        fonteSom = GetComponent<AudioSource>();
+        if (fonteSom == null)
+            fonteSom = gameObject.AddComponent<AudioSource>();
+
+        fonteSom.playOnAwake = false;
+        fonteSom.loop = false;
+        fonteSom.spatialBlend = 0f;   // som 2D
 
         // Salva a posição inicial da Gina
         posicaoInicial = transform.position;
@@ -90,6 +107,15 @@ public class Controle : MonoBehaviour
         }
 
         tiroAnterior = ControleMobile.tiro;
+    }
+
+    // TOCAR SOM (efeitos curtos, podem se sobrepor)
+    void TocarSom(AudioClip clip)
+    {
+        if (clip == null || fonteSom == null)
+            return;
+
+        fonteSom.PlayOneShot(clip, volumeSons);
     }
 
     // MOVIMENTO DO JOGADOR
@@ -155,12 +181,16 @@ public class Controle : MonoBehaviour
     {
         if (animator != null)
             animator.SetTrigger("Ataque");
+
+        TocarSom(somAtaque);
     }
 
     // PULO
     void pula()
     {
         rb.AddForce(Vector2.up * forcaDoPulo);
+
+        TocarSom(somPulo);
     }
 
     // IMPULSO DA PLATAFORMA
@@ -180,6 +210,8 @@ public class Controle : MonoBehaviour
             Vector2.right * forca,
             ForceMode2D.Impulse
         );
+
+        TocarSom(somImpulso);
 
         rotinaImpulso = StartCoroutine(
             FinalizarImpulso(duracao)
@@ -239,11 +271,16 @@ public class Controle : MonoBehaviour
     {
         if (collision.CompareTag("coins"))
         {
-            gcPlayer.coins++;
-            gcPlayer.coinsText.text = gcPlayer.coins.ToString();
+            if (gcPlayer != null && gcPlayer.coinsText != null)
+            {
+                gcPlayer.coins++;
+                gcPlayer.coinsText.text = gcPlayer.coins.ToString();
+            }
 
             if (GerenciadorPontuacao.instancia != null)
-                GerenciadorPontuacao.instancia.ColetarItem();   // <-- NOVO (+10)
+                GerenciadorPontuacao.instancia.ColetarItem();   // +10
+
+            TocarSom(somColetar);
 
             Destroy(collision.gameObject);
         }
@@ -319,6 +356,8 @@ public class Controle : MonoBehaviour
             animator.SetBool("Correndo", false);
             animator.SetBool("NoChao", false);
         }
+
+        TocarSom(somRenascer);
 
         renascendo = false;
 

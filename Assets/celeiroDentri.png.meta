@@ -156,7 +156,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      celeiroDentri_0: -5753695790174094430
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
