@@ -1,6 +1,8 @@
+
 using System.Collections;
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class Saude : MonoBehaviour
 {
@@ -8,10 +10,14 @@ public class Saude : MonoBehaviour
     public int saude = 100;
 
     [Header("Pontos ao derrotar (só inimigos)")]
-    public int pontosAoDerrotar = 20;   // galinha 20 | pré-boss 100 | boss final 200
+    public int pontosAoDerrotar = 20;
+
+    [Header("Barra de vida dos inimigos")]
+    public Slider barraVida;
+    public GameObject canvasVida;
 
     [Header("Tela de morte")]
-    public GameObject painelMorte;      // NÃO pode ser pai dos corações nem do gerenciador
+    public GameObject painelMorte;
     public TextMeshProUGUI textoMorte;
 
     [Header("Invulnerabilidade (só Player)")]
@@ -22,11 +28,10 @@ public class Saude : MonoBehaviour
     public AudioClip somMorte;
     [Range(0f, 1f)] public float volumeMorte = 1f;
 
-    // Player: som ao perder um coração | Inimigo: som de acerto do golpe
     public AudioClip somDano;
     [Range(0f, 1f)] public float volumeDano = 1f;
 
-    public AudioClip somRenascer;       // só Player
+    public AudioClip somRenascer;
     [Range(0f, 1f)] public float volumeRenascer = 1f;
 
     [Header("Debug")]
@@ -44,6 +49,7 @@ public class Saude : MonoBehaviour
         morto = false;
 
         animator = GetComponent<Animator>();
+
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
 
@@ -52,14 +58,29 @@ public class Saude : MonoBehaviour
         sprite = GetComponentInChildren<SpriteRenderer>();
 
         posicaoInicial = transform.position;
+
+        // INICIALIZA A BARRA DE VIDA DOS INIMIGOS
+        if (!CompareTag("Player"))
+        {
+            if (barraVida != null)
+            {
+                barraVida.minValue = 0;
+                barraVida.maxValue = saude;
+                barraVida.value = saude;
+            }
+        }
     }
 
-    // DANO NORMAL (inimigos, tiros...)
+    // =========================
+    // DANO NORMAL
+    // =========================
+
     public void dano(int x)
     {
         if (morto)
             return;
 
+        // PLAYER
         if (CompareTag("Player"))
         {
             if (invulneravel)
@@ -85,23 +106,33 @@ public class Saude : MonoBehaviour
             return;
         }
 
-        // Inimigos
+        // INIMIGOS
         saude -= x;
+
+        saude = Mathf.Max(0, saude);
+
         Debug.Log(gameObject.name + " Vida: " + saude);
+
+        // ATUALIZA A BARRA DE VIDA
+        if (barraVida != null)
+        {
+            barraVida.value = saude;
+        }
 
         if (saude <= 0)
         {
-            // Golpe final: toca só o som de morte (dentro de morrer)
             morrer();
         }
         else
         {
-            // Som de acerto (golpe atingiu o inimigo mas ele sobreviveu)
             TocarSom(somDano, volumeDano);
         }
     }
 
-    // DANO INSTANTÂNEO (zona mortal)
+    // =========================
+    // DANO INSTANTÂNEO
+    // =========================
+
     public void danoMax()
     {
         if (morto)
@@ -122,10 +153,17 @@ public class Saude : MonoBehaviour
         }
 
         saude = 0;
+
+        if (barraVida != null)
+            barraVida.value = 0;
+
         morrer();
     }
 
-    // Retorna true se ainda restam corações
+    // =========================
+    // PERDER CORAÇÃO
+    // =========================
+
     bool PerderCoracao()
     {
         GerenciadorVidas g = GerenciadorVidas.Instancia;
@@ -133,23 +171,29 @@ public class Saude : MonoBehaviour
         if (g == null)
         {
             Debug.LogError("GerenciadorVidas não está na cena!");
-            return false;   // sem gerenciador, a Gina morre (não fica imortal)
+            return false;
         }
 
         return g.PerderVida();
     }
+
+    // =========================
+    // INVULNERABILIDADE
+    // =========================
 
     IEnumerator Invulnerabilidade()
     {
         invulneravel = true;
 
         float tempo = 0f;
+
         while (tempo < tempoInvulneravel)
         {
             if (sprite != null)
                 sprite.enabled = !sprite.enabled;
 
             yield return new WaitForSeconds(0.1f);
+
             tempo += 0.1f;
         }
 
@@ -159,7 +203,10 @@ public class Saude : MonoBehaviour
         invulneravel = false;
     }
 
+    // =========================
     // MORTE
+    // =========================
+
     void morrer(bool penalizar = true)
     {
         morto = true;
@@ -173,7 +220,6 @@ public class Saude : MonoBehaviour
         if (animator != null)
             animator.SetTrigger("Morte");
 
-        // SOM DE MORTE
         TocarSom(somMorte, volumeMorte);
 
         if (CompareTag("Player"))
@@ -182,16 +228,25 @@ public class Saude : MonoBehaviour
                 GerenciadorPontuacao.instancia.Morrer();
 
             mostrarTelaMorte();
+
             StartCoroutine(reiniciarNoCheckpoint());
         }
         else
         {
+            // ESCONDE A BARRA DE VIDA DO INIMIGO
+            if (canvasVida != null)
+                canvasVida.SetActive(false);
+
             if (GerenciadorPontuacao.instancia != null)
                 GerenciadorPontuacao.instancia.Adicionar(pontosAoDerrotar);
 
             StartCoroutine(destruirInimigo());
         }
     }
+
+    // =========================
+    // TELA DE MORTE
+    // =========================
 
     void mostrarTelaMorte()
     {
@@ -202,7 +257,10 @@ public class Saude : MonoBehaviour
             textoMorte.text = "VOCÊ MORREU";
     }
 
+    // =========================
     // RENASCIMENTO NO CHECKPOINT
+    // =========================
+
     IEnumerator reiniciarNoCheckpoint()
     {
         yield return new WaitForSeconds(2f);
@@ -224,7 +282,7 @@ public class Saude : MonoBehaviour
         saude = 100;
         morto = false;
 
-        // Devolve os corações
+        // DEVOLVE OS CORAÇÕES
         if (GerenciadorVidas.Instancia != null)
             GerenciadorVidas.Instancia.ResetarVidas();
 
@@ -251,13 +309,21 @@ public class Saude : MonoBehaviour
         Log("GINA RENASCEU!");
     }
 
+    // =========================
+    // DESTRUIR INIMIGO
+    // =========================
+
     IEnumerator destruirInimigo()
     {
         yield return new WaitForSeconds(1.5f);
+
         Destroy(gameObject);
     }
 
-    // Toca um som na posição da câmera (não é cortado se o objeto for destruído)
+    // =========================
+    // SONS
+    // =========================
+
     void TocarSom(AudioClip clip, float volume)
     {
         if (clip == null)
@@ -269,6 +335,10 @@ public class Saude : MonoBehaviour
 
         AudioSource.PlayClipAtPoint(clip, pos, volume);
     }
+
+    // =========================
+    // DEBUG
+    // =========================
 
     void Log(string msg)
     {

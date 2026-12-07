@@ -10,6 +10,13 @@ public class galinhaGorda : MonoBehaviour
 
     private float proximoAtaque;
 
+    private NewBehaviourScript patrulha;
+
+    void Start()
+    {
+        patrulha = GetComponentInParent<NewBehaviourScript>();
+    }
+
     void Update()
     {
         if (player == null)
@@ -20,12 +27,12 @@ public class galinhaGorda : MonoBehaviour
             player.position
         );
 
-        // Verifica se o jogador está na frente
-        float direcao = player.position.x - transform.position.x;
+        float direcaoX = player.position.x - transform.position.x;
 
-        bool naFrente =
-            (transform.localScale.x > 0 && direcao > 0) ||
-            (transform.localScale.x < 0 && direcao < 0);
+        // Verifica se Gina está na frente da galinha
+        bool naFrente = patrulha.OlhandoEsquerda
+            ? direcaoX < 0
+            : direcaoX > 0;
 
         if (distancia <= distanciaDetectar && naFrente)
         {
@@ -40,11 +47,18 @@ public class galinhaGorda : MonoBehaviour
 
         proximoAtaque = Time.time + tempoEntreAtaques;
 
+        // MESMA LÓGICA DO SEU PRIMEIRO CÓDIGO
         Saude saude = player.GetComponent<Saude>();
 
         if (saude != null && player.CompareTag("Player"))
         {
             saude.dano(dano);
+
+            Debug.Log("GALINHA CAUSOU DANO!");
+        }
+        else
+        {
+            Debug.LogWarning("Saude não encontrado ou Gina sem Tag Player!");
         }
     }
 }
