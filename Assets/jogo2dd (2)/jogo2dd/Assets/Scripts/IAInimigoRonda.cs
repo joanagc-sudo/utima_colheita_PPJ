@@ -34,13 +34,34 @@ public class NewBehaviourScript : MonoBehaviour
 
     void Start()
     {
+        // VERIFICA SE O INIMIGO FOI CONFIGURADO
         if (inimigo == null)
         {
-            Debug.LogError("Inimigo não configurado!");
+            Debug.LogError("Inimigo não configurado em: " + gameObject.name, gameObject);
             enabled = false;
             return;
         }
 
+        // VERIFICA SE OS PONTOS FORAM CONFIGURADOS
+        if (pontos == null || pontos.Length == 0)
+        {
+            Debug.LogError("Pontos de patrulha não configurados em: " + gameObject.name, gameObject);
+            enabled = false;
+            return;
+        }
+
+        // VERIFICA SE ALGUM PONTO ESTÁ VAZIO
+        for (int p = 0; p < pontos.Length; p++)
+        {
+            if (pontos[p] == null)
+            {
+                Debug.LogError("Ponto " + p + " está vazio em: " + gameObject.name, gameObject);
+                enabled = false;
+                return;
+            }
+        }
+
+        // IMPORTANTE: movimenta somente o inimigo (filho)
         inimigoTransform = inimigo.transform;
 
         sr = inimigo.GetComponent<SpriteRenderer>();
@@ -63,24 +84,18 @@ public class NewBehaviourScript : MonoBehaviour
             saudeInimigo = GetComponent<Saude>();
 
         if (saudeInimigo == null)
-            Debug.LogWarning("Saude não encontrado: a ronda não vai parar ao morrer!");
+            Debug.LogWarning("Saude não encontrado em: " + gameObject.name + " (a ronda não vai parar ao morrer)", gameObject);
 
         if (sr == null)
-            Debug.LogError("SpriteRenderer não encontrado!");
+            Debug.LogError("SpriteRenderer não encontrado em: " + gameObject.name, gameObject);
 
         if (animator == null)
-            Debug.LogWarning("Animator não encontrado!");
-
-        if (pontos == null || pontos.Length == 0)
-        {
-            Debug.LogError("Pontos de patrulha não configurados!");
-            enabled = false;
-            return;
-        }
+            Debug.LogWarning("Animator não encontrado em: " + gameObject.name, gameObject);
     }
 
     void Update()
     {
+        // Verifica se o inimigo ainda existe
         if (inimigoTransform == null)
             return;
 
@@ -99,6 +114,7 @@ public class NewBehaviourScript : MonoBehaviour
         if (i >= pontos.Length)
             return;
 
+        // Espera antes de continuar
         if (Time.time >= proxTempo)
             seMovendo = true;
 
@@ -153,6 +169,7 @@ public class NewBehaviourScript : MonoBehaviour
             if (animator != null)
                 animator.SetBool("Andando", false);
 
+            // VERIFICA O FINAL DA PATRULHA
             if (i >= pontos.Length)
             {
                 if (loop)
