@@ -323,26 +323,21 @@ public class Controle : MonoBehaviour
 
         recebendoImpulso = false;
 
+        // Escolhe o destino
+        Vector3 destino = Checkpoint.TemCheckpoint
+            ? Checkpoint.PosicaoRespawn
+            : posicaoInicial;
+
+        Debug.Log("Posição inicial: " + posicaoInicial);
+        Debug.Log("Checkpoint ativo: " + Checkpoint.TemCheckpoint);
+        Debug.Log("Destino do renascimento: " + destino);
+
         // Para a física
         rb.velocity = Vector2.zero;
+        rb.angularVelocity = 0f;
 
-        // Escolhe o último checkpoint ou posição inicial
-        Vector3 destino;
-
-        if (Checkpoint.TemCheckpoint)
-        {
-            destino = Checkpoint.PosicaoRespawn;
-            Debug.Log("Renascendo no último checkpoint!");
-        }
-        else
-        {
-            destino = posicaoInicial;
-            Debug.Log("Renascendo na posição inicial!");
-        }
-
-        // Teletransporta Gina
+        // Teletransporta
         rb.position = new Vector2(destino.x, destino.y);
-        rb.velocity = Vector2.zero;
         transform.position = destino;
 
         // Reinicia controles
@@ -350,7 +345,6 @@ public class Controle : MonoBehaviour
         puloAnterior = false;
         tiroAnterior = false;
 
-        // Atualiza animações
         if (animator != null)
         {
             animator.SetBool("Correndo", false);

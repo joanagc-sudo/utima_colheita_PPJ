@@ -35,18 +35,21 @@ public class NewBehaviourScript : MonoBehaviour
         sr = inimigo.GetComponent<SpriteRenderer>();
         saude = inimigo.GetComponent<Saude>();
 
-        // Procura o Animator no próprio objeto, no pai e nos filhos
         animator = inimigo.GetComponent<Animator>();
+
         if (animator == null)
             animator = inimigo.GetComponentInParent<Animator>();
+
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
 
         if (animator == null)
-            Debug.LogError("Animator não encontrado em " + gameObject.name, gameObject);
+            Debug.LogError("Animator não encontrado em " + gameObject.name);
+
         if (saude == null)
-            Debug.LogError("Saude não encontrado em " + inimigo.name, inimigo);
+            Debug.LogError("Saude não encontrado em " + inimigo.name);
     }
+
     void Update()
     {
         if (saude == null || saude.morto)
@@ -73,7 +76,7 @@ public class NewBehaviourScript : MonoBehaviour
 
         Vector3 alvo = pontos[i].transform.position;
 
-        // virar
+        // Virar inimigo
         sr.flipX = alvo.x < inimigoTransform.position.x;
 
         inimigoTransform.position = Vector3.MoveTowards(
@@ -88,6 +91,7 @@ public class NewBehaviourScript : MonoBehaviour
         if (Vector3.Distance(inimigoTransform.position, alvo) <= 0.5f)
         {
             i++;
+
             proxTempo = Time.time + espera;
             seMovendo = false;
 
@@ -96,26 +100,44 @@ public class NewBehaviourScript : MonoBehaviour
 
             if (i >= pontos.Length)
             {
-                if (loop) i = 0;
-                else seMovendo = false;
+                if (loop)
+                    i = 0;
+                else
+                    seMovendo = false;
             }
         }
     }
 
     // =========================
-    // 👁️ SISTEMA DE VISÃO
+    // SISTEMA DE VISÃO
     // =========================
+
     bool PodeVerPlayer()
     {
-        if (player == null)
+        if (player == null || sr == null)
             return false;
 
-        float distancia = Vector2.Distance(inimigoTransform.position, player.position);
+        float distancia = Vector2.Distance(
+            inimigoTransform.position,
+            player.position
+        );
 
         if (distancia > distanciaVisao)
             return false;
 
-        Vector2 direcao = (player.position - inimigoTransform.position).normalized;
+        // Verifica se Gina está na frente
+        float direcaoX = player.position.x - inimigoTransform.position.x;
+
+        bool naFrente = sr.flipX
+            ? direcaoX < 0
+            : direcaoX > 0;
+
+        if (!naFrente)
+            return false;
+
+        Vector2 direcao = (
+            player.position - inimigoTransform.position
+        ).normalized;
 
         RaycastHit2D hit = Physics2D.Raycast(
             inimigoTransform.position,
@@ -135,9 +157,11 @@ public class NewBehaviourScript : MonoBehaviour
     // =========================
     // ATAQUE
     // =========================
+
     public void Ataca()
     {
-        if (atacando) return;
+        if (atacando)
+            return;
 
         atacando = true;
 

@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class Checkpoint : MonoBehaviour
@@ -16,16 +15,13 @@ public class Checkpoint : MonoBehaviour
     private bool ativado = false;
     private bool jaAtivado;
 
-
-void Start()
+    void Start()
     {
         Debug.Log("Checkpoint iniciado!");
 
+        // Não exige Animator
         if (animator == null)
             animator = GetComponent<Animator>();
-
-        if (animator == null)
-            Debug.LogError("ERRO: Animator não encontrado!");
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -52,7 +48,7 @@ void Start()
 
         Debug.Log("POSIÇÃO DO CHECKPOINT SALVA: " + PosicaoRespawn);
 
-        // EXECUTA A ANIMAÇÃO
+        // EXECUTA A ANIMAÇÃO SOMENTE SE EXISTIR ANIMATOR
         if (animator != null)
         {
             animator.SetTrigger("AtivarCheckpoint");
@@ -60,7 +56,7 @@ void Start()
             Debug.Log("ANIMAÇÃO DO CHECKPOINT ATIVADA!");
         }
 
-        // dentro do OnTriggerEnter2D, depois de verificar o Player:
+        // CONTABILIZA A PONTUAÇÃO
         if (!jaAtivado)
         {
             jaAtivado = true;

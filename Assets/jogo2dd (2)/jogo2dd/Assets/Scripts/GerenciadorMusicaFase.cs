@@ -42,7 +42,6 @@ public class GerenciadorMusicaFase : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // Verifique o nome exato da cena da Fase 1 aqui embaixo
         if (scene.name == "Fase1")
         {
             if (audioSource.clip != musicaFase1)
@@ -60,6 +59,11 @@ public class GerenciadorMusicaFase : MonoBehaviour
                 audioSource.clip = musicaMenuOuCutscene;
                 audioSource.Play();
             }
+        }
+        else if (scene.name == "Fase2")
+        {
+            audioSource.Stop();
+            audioSource.clip = null;
         }
     }
 }
