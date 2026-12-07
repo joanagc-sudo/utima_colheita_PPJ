@@ -1,0 +1,398 @@
+fileFormatVersion: 2
+guid: 0cd3679bf72e5e049af091fdbb35e51f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2332301657586251755
+    second: minhocabossmorrendo (1)_0
+  - first:
+      213: -3182239101187240298
+    second: minhocabossmorrendo (1)_1
+  - first:
+      213: -6288172816475697511
+    second: minhocabossmorrendo (1)_2
+  - first:
+      213: -3394283206731721197
+    second: minhocabossmorrendo (1)_3
+  - first:
+      213: -7117612270767189613
+    second: minhocabossmorrendo (1)_4
+  - first:
+      213: 4153564762670622318
+    second: minhocabossmorrendo (1)_5
+  - first:
+      213: 5265713947778020437
+    second: minhocabossmorrendo (1)_6
+  - first:
+      213: -6319252174044669259
+    second: minhocabossmorrendo (1)_7
+  - first:
+      213: 6259681150863220287
+    second: minhocabossmorrendo (1)_8
+  - first:
+      213: -6740113820863548632
+    second: minhocabossmorrendo (1)_9
+  - first:
+      213: 3218161509786807666
+    second: minhocabossmorrendo (1)_10
+  - first:
+      213: 402240617193536184
+    second: minhocabossmorrendo (1)_11
+  - first:
+      213: 2047996908551336723
+    second: minhocabossmorrendo (1)_12
+  - first:
+      213: -559126705627961923
+    second: minhocabossmorrendo (1)_13
+  - first:
+      213: 7046028975598145672
+    second: minhocabossmorrendo (1)_14
+  - first:
+      213: 5344438303214838707
+    second: minhocabossmorrendo (1)_15
+  - first:
+      213: 7155543162681375706
+    second: minhocabossmorrendo (1)_16
+  - first:
+      213: -7812145089153387082
+    second: minhocabossmorrendo (1)_17
+  - first:
+      213: 935827718917812589
+    second: minhocabossmorrendo (1)_18
+  - first:
+      213: 2759877900441884823
+    second: minhocabossmorrendo (1)_19
+  - first:
+      213: -2803101323041154818
+    second: minhocabossmorrendo (1)_20
+  - first:
+      213: -3779274844618702994
+    second: minhocabossmorrendo (1)_21
+  - first:
+      213: 7413914989231679837
+    second: minhocabossmorrendo (1)_22
+  - first:
+      213: -3402246474675340821
+    second: minhocabossmorrendo (1)_23
+  - first:
+      213: -759572065703287211
+    second: minhocabossmorrendo (1)_24
+  - first:
+      213: 3675418481265174670
+    second: minhocabossmorrendo (1)_25
+  - first:
+      213: 4217156656492780297
+    second: minhocabossmorrendo (1)_26
+  - first:
+      213: 1813625320463282039
+    second: minhocabossmorrendo (1)_27
+  - first:
+      213: 2950231711250674412
+    second: minhocabossmorrendo (1)_28
+  - first:
+      213: -2702981989863202282
+    second: minhocabossmorrendo (1)_29
+  - first:
+      213: -12125961940237007
+    second: minhocabossmorrendo (1)_30
+  - first:
+      213: -3031096233923317648
+    second: minhocabossmorrendo (1)_31
+  - first:
+      213: 2000485773976325548
+    second: minhocabossmorrendo (1)_32
+  - first:
+      213: 2855371361300046395
+    second: minhocabossmorrendo (1)_33
+  - first:
+      213: 1889817749920381249
+    second: minhocabossmorrendo (1)_34
+  - first:
+      213: -4663595346929889418
+    second: minhocabossmorrendo (1)_35
+  - first:
+      213: 3665089667764132397
+    second: minhocabossmorrendo (1)_36
+  - first:
+      213: -576640002925198842
+    second: minhocabossmorrendo (1)_37
+  - first:
+      213: -6196154752170846433
+    second: minhocabossmorrendo (1)_38
+  - first:
+      213: -6225621596708932538
+    second: minhocabossmorrendo (1)_39
+  - first:
+      213: -7542281226695391503
+    second: minhocabossmorrendo (1)_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: minhocabossmorrendo (1)_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 658
+        width: 196
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7bb7120000e5020800000000000000
+      internalID: 2332301657586251755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minhocabossmorrendo (1)_1
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 655
+        width: 184
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e406fc56a66d3d0800000000000000
+      internalID: -3182239101187240298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minhocabossmorrendo (1)_5
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 675
+        width: 175
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66ef86252d64a930800000000000000
+      internalID: 4153564762670622318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minhocabossmorrendo (1)_16
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 388
+        width: 187
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb399248989d4360800000000000000
+      internalID: 7155543162681375706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minhocabossmorrendo (1)_23
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 399
+        width: 183
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9b6ae6bdac8c0d0800000000000000
+      internalID: -3402246474675340821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minhocabossmorrendo (1)_33
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 352
+        width: 164
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32ec1cef1150a720800000000000000
+      internalID: 2855371361300046395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minhocabossmorrendo (1)_39
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 76
+        width: 115
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644f92e74262a99a0800000000000000
+      internalID: -6225621596708932538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: edd80bc27fabd5846973621ce4395bf4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      minhocabossmorrendo (1)_41: -2002314360
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
