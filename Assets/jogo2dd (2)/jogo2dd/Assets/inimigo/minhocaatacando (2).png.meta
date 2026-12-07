@@ -133,6 +133,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -335,7 +348,16 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      minhocaatacando (2)_0: 7801664807193171953
+      minhocaatacando (2)_1: 8583146600579347893
+      minhocaatacando (2)_2: -2312718844321001357
+      minhocaatacando (2)_3: 8503261950318346229
+      minhocaatacando (2)_4: 7171689274358468022
+      minhocaatacando (2)_5: 1436807185717099383
+      minhocaatacando (2)_6: 1700451826334635730
+      minhocaatacando (2)_7: -9060306552087513848
+      minhocaatacando (2)_8: 7429287191113673531
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
