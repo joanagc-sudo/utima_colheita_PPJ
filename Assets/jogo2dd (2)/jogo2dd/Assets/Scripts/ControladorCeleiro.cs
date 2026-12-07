@@ -35,43 +35,52 @@ public class ControladorCeleiro : MonoBehaviour
 
     IEnumerator ExecutarCutScene()
     {
-        if (iniciou) yield break;
+        if (iniciou)
+            yield break;
 
         iniciou = true;
 
-        // Jorge caminha até a galinha
+        // 1. Jorge caminha de costas até a galinha
         yield return StartCoroutine(
-            CaminharAte(pontoGalinha)
+            CaminharAte(pontoGalinha, "JorgeAndandoDeCostas")
         );
 
-        // A galinha começa sua animação
-        animacaoGalinha.enabled = true;
         Debug.Log("JORGE CHEGOU NA GALINHA!");
+
+        // 2. A galinha começa a animação e se transforma
+        animacaoGalinha.enabled = true;
         animacaoGalinha.Play("GalinhaNormal", 0, 0f);
 
-        // Aguarda a transformação terminar
+        Debug.Log("A GALINHA COMECOU A TRANSFORMACAO!");
+
+        // 3. Aguarda a animação da galinha terminar
         yield return new WaitForSeconds(tempoAnimacaoGalinha);
 
-        // Jorge caminha até o papel
+        // 4. Jorge caminha de lado até o papel
         yield return StartCoroutine(
-            CaminharAte(pontoPapel)
+            CaminharAte(pontoPapel, "JorgeAndandoDeLado")
         );
 
-        // O papel do chão desaparece
+        Debug.Log("JORGE CHEGOU AO PAPEL!");
+
+        // 5. O papel desaparece
         papel.SetActive(false);
 
-        // O diário ampliado aparece
+        // 6. O diário ampliado aparece
         diarioAmpliado.SetActive(true);
 
-        Debug.Log("Jorge encontrou o diário!");
+        Debug.Log("JORGE ENCONTROU O DIARIO!");
     }
-    IEnumerator CaminharAte(RectTransform destino)
+
+    IEnumerator CaminharAte(RectTransform destino, string nomeAnimacao)
     {
+        // Ativa a animação escolhida
         animacaoJorge.enabled = true;
-        animacaoJorge.Play("JorgeAndandoDeCostas", 0, 0f);
+        animacaoJorge.Play(nomeAnimacao, 0, 0f);
 
-        Debug.Log("JORGE COMEÇOU A CAMINHAR!");
+        Debug.Log("JORGE COMECOU A CAMINHAR: " + nomeAnimacao);
 
+        // Move Jorge até o ponto de chegada
         while (Vector3.Distance(jorge.position, destino.position) > 5f)
         {
             jorge.position = Vector3.MoveTowards(
@@ -83,10 +92,10 @@ public class ControladorCeleiro : MonoBehaviour
             yield return null;
         }
 
+        // Garante que Jorge pare exatamente no destino
         jorge.position = destino.position;
 
+        // Para a animação
         animacaoJorge.enabled = false;
-
-        Debug.Log("JORGE CHEGOU AO DESTINO!");
     }
 }

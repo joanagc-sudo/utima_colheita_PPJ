@@ -4,11 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class InteracaoDiario : MonoBehaviour
 {
-    [Header("Elementos")]
     public GameObject diarioAmpliado;
-    public GameObject telaPreta;
-
-    [Header("Cena seguinte")]
     public string nomeDaCena = "Fase3";
 
     void Start()
