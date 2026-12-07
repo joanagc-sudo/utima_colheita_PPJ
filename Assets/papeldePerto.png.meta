@@ -180,7 +180,9 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      papeldePerto_0: 3098293802505722241
+      papeldePerto_1: 87259977459048892
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

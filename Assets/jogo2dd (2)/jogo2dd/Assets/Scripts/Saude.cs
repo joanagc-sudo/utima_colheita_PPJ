@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 using TMPro;
@@ -15,6 +14,13 @@ public class Saude : MonoBehaviour
     [Header("Barra de vida dos inimigos")]
     public Slider barraVida;
     public GameObject canvasVida;
+
+    [Header("Texto de vida (boss)")]
+    public TextMeshPro textoVida;              // TextMeshPro 3D (World Space), não o UGUI
+    public string formatoTexto = "{0} / {1}";  // {0} = vida atual, {1} = vida máxima
+    public Color corVidaCheia = Color.green;
+    public Color corVidaMedia = Color.yellow;
+    public Color corVidaBaixa = Color.red;
 
     [Header("Tela de morte")]
     public GameObject painelMorte;
@@ -43,6 +49,7 @@ public class Saude : MonoBehaviour
     private SpriteRenderer sprite;
 
     private Vector3 posicaoInicial;
+    private int saudeMaxima;
 
     void Start()
     {
@@ -58,8 +65,9 @@ public class Saude : MonoBehaviour
         sprite = GetComponentInChildren<SpriteRenderer>();
 
         posicaoInicial = transform.position;
+        saudeMaxima = saude;
 
-        // INICIALIZA A BARRA DE VIDA DOS INIMIGOS
+        // INICIALIZA A BARRA E O TEXTO DE VIDA DOS INIMIGOS
         if (!CompareTag("Player"))
         {
             if (barraVida != null)
@@ -68,7 +76,42 @@ public class Saude : MonoBehaviour
                 barraVida.maxValue = saude;
                 barraVida.value = saude;
             }
+
+            AtualizarTextoVida();
         }
+    }
+
+    // =========================
+    // TEXTO DE VIDA (COM COR)
+    // =========================
+
+    void AtualizarTextoVida()
+    {
+        if (textoVida == null)
+            return;
+
+        textoVida.text = string.Format(formatoTexto, saude, saudeMaxima);
+
+        float porcentagem = saudeMaxima > 0
+            ? Mathf.Clamp01((float)saude / saudeMaxima)
+            : 0f;
+
+        Color cor;
+
+        if (porcentagem > 0.5f)
+        {
+            // 100% -> 50% : verde -> amarelo
+            float t = (porcentagem - 0.5f) / 0.5f;
+            cor = Color.Lerp(corVidaMedia, corVidaCheia, t);
+        }
+        else
+        {
+            // 50% -> 0% : amarelo -> vermelho
+            float t = porcentagem / 0.5f;
+            cor = Color.Lerp(corVidaBaixa, corVidaMedia, t);
+        }
+
+        textoVida.color = cor;
     }
 
     // =========================
@@ -119,6 +162,9 @@ public class Saude : MonoBehaviour
             barraVida.value = saude;
         }
 
+        // ATUALIZA O TEXTO DE VIDA
+        AtualizarTextoVida();
+
         if (saude <= 0)
         {
             morrer();
@@ -156,6 +202,8 @@ public class Saude : MonoBehaviour
 
         if (barraVida != null)
             barraVida.value = 0;
+
+        AtualizarTextoVida();
 
         morrer();
     }
@@ -233,9 +281,12 @@ public class Saude : MonoBehaviour
         }
         else
         {
-            // ESCONDE A BARRA DE VIDA DO INIMIGO
+            // ESCONDE A BARRA E O TEXTO DE VIDA DO INIMIGO
             if (canvasVida != null)
                 canvasVida.SetActive(false);
+
+            if (textoVida != null)
+                textoVida.gameObject.SetActive(false);
 
             if (GerenciadorPontuacao.instancia != null)
                 GerenciadorPontuacao.instancia.Adicionar(pontosAoDerrotar);

@@ -135,11 +135,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 57
-        y: 628
+        y: 629
         width: 183
         height: 244
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -156,11 +156,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 359
-        y: 646
+        y: 649
         width: 179
-        height: 208
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5124145, y: 0.60683763}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -177,11 +177,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 658
-        y: 658
+        y: 668
         width: 180
-        height: 184
+        height: 177
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -197,12 +197,12 @@ TextureImporter:
       name: galinhagordamorrendo_3
       rect:
         serializedVersion: 2
-        x: 52
-        y: 371
+        x: 53
+        y: 377
         width: 193
-        height: 158
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 154
+      alignment: 9
+      pivot: {x: 0.51151407, y: 0.47835532}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -218,12 +218,12 @@ TextureImporter:
       name: galinhagordamorrendo_4
       rect:
         serializedVersion: 2
-        x: 334
-        y: 395
+        x: 331
+        y: 401
         width: 230
-        height: 111
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.58630013}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -240,11 +240,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 634
-        y: 397
+        y: 402
         width: 231
-        height: 106
+        height: 101
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -260,12 +260,12 @@ TextureImporter:
       name: galinhagordamorrendo_6
       rect:
         serializedVersion: 2
-        x: 19
-        y: 109
+        x: 20
+        y: 114
         width: 261
-        height: 83
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5127711, y: 0.7008038}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -280,7 +280,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 548e72583434f124e84b6dbea27f6e7d
     internalID: 0
     vertices: []
     indices: 
