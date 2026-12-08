@@ -11554,6 +11554,7 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
+  tempoAntesDosCreditos: 3
 --- !u!4 &553891609
 Transform:
   m_ObjectHideFlags: 0
@@ -18577,6 +18578,7 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
+  tempoAntesDosCreditos: 3
 --- !u!4 &943575342
 Transform:
   m_ObjectHideFlags: 0
@@ -22490,6 +22492,7 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
+  tempoAntesDosCreditos: 3
 --- !u!4 &1123163117
 Transform:
   m_ObjectHideFlags: 0
@@ -24862,6 +24865,7 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
+  tempoAntesDosCreditos: 3
 --- !u!4 &1293729303
 Transform:
   m_ObjectHideFlags: 0
@@ -29264,7 +29268,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 86.22362, y: 20.095802, z: 86.28876, w: 19.633938}
+  m_margin: {x: 42.993336, y: 20.095802, z: 35.540146, w: 19.633938}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -31623,6 +31627,7 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
+  tempoAntesDosCreditos: 3
 --- !u!4 &1644024532
 Transform:
   m_ObjectHideFlags: 0
@@ -32025,6 +32030,7 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
+  tempoAntesDosCreditos: 3
 --- !u!4 &1664574833
 Transform:
   m_ObjectHideFlags: 0
