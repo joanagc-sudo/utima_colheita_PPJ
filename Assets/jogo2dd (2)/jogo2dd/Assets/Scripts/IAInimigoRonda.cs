@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class NewBehaviourScript : MonoBehaviour
 {
@@ -14,6 +17,9 @@ public class NewBehaviourScript : MonoBehaviour
     [Header("Configurações")]
     public bool loop = true;
 
+    [Header("Final do jogo")]
+    public float tempoAntesDosCreditos = 3f;
+
     private Transform inimigoTransform;
     private SpriteRenderer sr;
     private Animator animator;
@@ -22,6 +28,7 @@ public class NewBehaviourScript : MonoBehaviour
     private int i = 0;
     private float proxTempo;
     private bool seMovendo = true;
+    private bool iniciouCreditos = false;
 
     // Informa a direção para o script de ataque
     public bool OlhandoEsquerda
@@ -74,7 +81,7 @@ public class NewBehaviourScript : MonoBehaviour
         if (animator == null)
             animator = inimigo.GetComponentInChildren<Animator>();
 
-        // PROCURA O SCRIPT DE SAÚDE (no inimigo, no pai dele ou neste objeto)
+        // PROCURA O SCRIPT DE SAÚDE
         saudeInimigo = inimigo.GetComponentInParent<Saude>();
 
         if (saudeInimigo == null)
@@ -104,6 +111,12 @@ public class NewBehaviourScript : MonoBehaviour
         {
             if (animator != null)
                 animator.SetBool("Andando", false);
+
+            if (!iniciouCreditos)
+            {
+                iniciouCreditos = true;
+                StartCoroutine(AbrirCreditos());
+            }
 
             return;
         }
@@ -178,5 +191,18 @@ public class NewBehaviourScript : MonoBehaviour
                     seMovendo = false;
             }
         }
+    }
+
+    // =========================
+    // FINAL DO JOGO
+    // =========================
+
+    IEnumerator AbrirCreditos()
+    {
+        // Aguarda a animação de morte do chefão
+        yield return new WaitForSeconds(tempoAntesDosCreditos);
+
+        // Carrega a tela de créditos
+        SceneManager.LoadScene("Creditos");
     }
 }
