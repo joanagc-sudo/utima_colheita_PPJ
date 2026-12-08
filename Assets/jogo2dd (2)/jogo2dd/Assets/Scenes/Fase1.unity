@@ -11239,7 +11239,7 @@ Transform:
   m_GameObject: {fileID: 1263270408}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 81.38, y: 5.7, z: 0}
+  m_LocalPosition: {x: 31.2, y: 4.974, z: 0}
   m_LocalScale: {x: 0.253, y: 0.2453, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11327,6 +11327,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 8300000, guid: 903ae94db7595d34da780453f4932a41, type: 3}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &1263270416
 MonoBehaviour:

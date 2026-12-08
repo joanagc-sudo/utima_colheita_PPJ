@@ -1,7 +1,9 @@
+
 using System.Collections;
 using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class Saude : MonoBehaviour
 {
@@ -16,8 +18,8 @@ public class Saude : MonoBehaviour
     public GameObject canvasVida;
 
     [Header("Texto de vida (boss)")]
-    public TextMeshPro textoVida;              // TextMeshPro 3D (World Space), não o UGUI
-    public string formatoTexto = "{0} / {1}";  // {0} = vida atual, {1} = vida máxima
+    public TextMeshPro textoVida;
+    public string formatoTexto = "{0} / {1}";
     public Color corVidaCheia = Color.green;
     public Color corVidaMedia = Color.yellow;
     public Color corVidaBaixa = Color.red;
@@ -39,6 +41,10 @@ public class Saude : MonoBehaviour
 
     public AudioClip somRenascer;
     [Range(0f, 1f)] public float volumeRenascer = 1f;
+
+    [Header("Final do jogo")]
+    public bool bossFinal = false;
+    public string nomeCenaFinal = "CenaFinal";
 
     [Header("Debug")]
     public bool mostrarLogs = true;
@@ -67,7 +73,6 @@ public class Saude : MonoBehaviour
         posicaoInicial = transform.position;
         saudeMaxima = saude;
 
-        // INICIALIZA A BARRA E O TEXTO DE VIDA DOS INIMIGOS
         if (!CompareTag("Player"))
         {
             if (barraVida != null)
@@ -82,7 +87,7 @@ public class Saude : MonoBehaviour
     }
 
     // =========================
-    // TEXTO DE VIDA (COM COR)
+    // TEXTO DE VIDA
     // =========================
 
     void AtualizarTextoVida()
@@ -100,13 +105,11 @@ public class Saude : MonoBehaviour
 
         if (porcentagem > 0.5f)
         {
-            // 100% -> 50% : verde -> amarelo
             float t = (porcentagem - 0.5f) / 0.5f;
             cor = Color.Lerp(corVidaMedia, corVidaCheia, t);
         }
         else
         {
-            // 50% -> 0% : amarelo -> vermelho
             float t = porcentagem / 0.5f;
             cor = Color.Lerp(corVidaBaixa, corVidaMedia, t);
         }
@@ -151,18 +154,13 @@ public class Saude : MonoBehaviour
 
         // INIMIGOS
         saude -= x;
-
         saude = Mathf.Max(0, saude);
 
         Debug.Log(gameObject.name + " Vida: " + saude);
 
-        // ATUALIZA A BARRA DE VIDA
         if (barraVida != null)
-        {
             barraVida.value = saude;
-        }
 
-        // ATUALIZA O TEXTO DE VIDA
         AtualizarTextoVida();
 
         if (saude <= 0)
@@ -257,6 +255,9 @@ public class Saude : MonoBehaviour
 
     void morrer(bool penalizar = true)
     {
+        if (morto)
+            return;
+
         morto = true;
 
         if (rb != null)
@@ -281,7 +282,6 @@ public class Saude : MonoBehaviour
         }
         else
         {
-            // ESCONDE A BARRA E O TEXTO DE VIDA DO INIMIGO
             if (canvasVida != null)
                 canvasVida.SetActive(false);
 
@@ -295,10 +295,6 @@ public class Saude : MonoBehaviour
         }
     }
 
-    // =========================
-    // TELA DE MORTE
-    // =========================
-
     void mostrarTelaMorte()
     {
         if (painelMorte != null)
@@ -307,11 +303,6 @@ public class Saude : MonoBehaviour
         if (textoMorte != null)
             textoMorte.text = "VOCÊ MORREU";
     }
-
-    // =========================
-    // RENASCIMENTO NO CHECKPOINT
-    // =========================
-
     IEnumerator reiniciarNoCheckpoint()
     {
         yield return new WaitForSeconds(2f);
@@ -333,7 +324,6 @@ public class Saude : MonoBehaviour
         saude = 100;
         morto = false;
 
-        // DEVOLVE OS CORAÇÕES
         if (GerenciadorVidas.Instancia != null)
             GerenciadorVidas.Instancia.ResetarVidas();
 
@@ -368,12 +358,15 @@ public class Saude : MonoBehaviour
     {
         yield return new WaitForSeconds(1.5f);
 
-        Destroy(gameObject);
+        if (bossFinal)
+        {
+            SceneManager.LoadScene(nomeCenaFinal);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
     }
-
-    // =========================
-    // SONS
-    // =========================
 
     void TocarSom(AudioClip clip, float volume)
     {
@@ -386,10 +379,6 @@ public class Saude : MonoBehaviour
 
         AudioSource.PlayClipAtPoint(clip, pos, volume);
     }
-
-    // =========================
-    // DEBUG
-    // =========================
 
     void Log(string msg)
     {

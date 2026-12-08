@@ -1,7 +1,5 @@
 ﻿
 using UnityEngine;
-using UnityEngine.SceneManagement;
-using System.Collections;
 
 public class NewBehaviourScript : MonoBehaviour
 {
@@ -17,9 +15,6 @@ public class NewBehaviourScript : MonoBehaviour
     [Header("Configurações")]
     public bool loop = true;
 
-    [Header("Final do jogo")]
-    public float tempoAntesDosCreditos = 3f;
-
     private Transform inimigoTransform;
     private SpriteRenderer sr;
     private Animator animator;
@@ -28,7 +23,6 @@ public class NewBehaviourScript : MonoBehaviour
     private int i = 0;
     private float proxTempo;
     private bool seMovendo = true;
-    private bool iniciouCreditos = false;
 
     // Informa a direção para o script de ataque
     public bool OlhandoEsquerda
@@ -41,7 +35,7 @@ public class NewBehaviourScript : MonoBehaviour
 
     void Start()
     {
-        // VERIFICA SE O INIMIGO FOI CONFIGURADO
+        // Verifica se o inimigo foi configurado
         if (inimigo == null)
         {
             Debug.LogError("Inimigo não configurado em: " + gameObject.name, gameObject);
@@ -49,7 +43,7 @@ public class NewBehaviourScript : MonoBehaviour
             return;
         }
 
-        // VERIFICA SE OS PONTOS FORAM CONFIGURADOS
+        // Verifica se os pontos foram configurados
         if (pontos == null || pontos.Length == 0)
         {
             Debug.LogError("Pontos de patrulha não configurados em: " + gameObject.name, gameObject);
@@ -57,7 +51,7 @@ public class NewBehaviourScript : MonoBehaviour
             return;
         }
 
-        // VERIFICA SE ALGUM PONTO ESTÁ VAZIO
+        // Verifica se algum ponto está vazio
         for (int p = 0; p < pontos.Length; p++)
         {
             if (pontos[p] == null)
@@ -68,7 +62,7 @@ public class NewBehaviourScript : MonoBehaviour
             }
         }
 
-        // IMPORTANTE: movimenta somente o inimigo (filho)
+        // Referência do inimigo
         inimigoTransform = inimigo.transform;
 
         sr = inimigo.GetComponent<SpriteRenderer>();
@@ -81,7 +75,7 @@ public class NewBehaviourScript : MonoBehaviour
         if (animator == null)
             animator = inimigo.GetComponentInChildren<Animator>();
 
-        // PROCURA O SCRIPT DE SAÚDE
+        // Procura o script de saúde
         saudeInimigo = inimigo.GetComponentInParent<Saude>();
 
         if (saudeInimigo == null)
@@ -91,7 +85,7 @@ public class NewBehaviourScript : MonoBehaviour
             saudeInimigo = GetComponent<Saude>();
 
         if (saudeInimigo == null)
-            Debug.LogWarning("Saude não encontrado em: " + gameObject.name + " (a ronda não vai parar ao morrer)", gameObject);
+            Debug.LogWarning("Saude não encontrado em: " + gameObject.name, gameObject);
 
         if (sr == null)
             Debug.LogError("SpriteRenderer não encontrado em: " + gameObject.name, gameObject);
@@ -106,17 +100,11 @@ public class NewBehaviourScript : MonoBehaviour
         if (inimigoTransform == null)
             return;
 
-        // PARA A RONDA SE O INIMIGO MORREU
+        // Para a movimentação se o inimigo morrer
         if (saudeInimigo != null && saudeInimigo.morto)
         {
             if (animator != null)
                 animator.SetBool("Andando", false);
-
-            if (!iniciouCreditos)
-            {
-                iniciouCreditos = true;
-                StartCoroutine(AbrirCreditos());
-            }
 
             return;
         }
@@ -134,10 +122,7 @@ public class NewBehaviourScript : MonoBehaviour
         Movimenta();
     }
 
-    // =========================
-    // MOVIMENTAÇÃO
-    // =========================
-
+    // Movimentação do inimigo
     void Movimenta()
     {
         if (inimigoTransform == null || inimigo == null)
@@ -157,11 +142,11 @@ public class NewBehaviourScript : MonoBehaviour
 
         Vector3 alvo = pontos[i].transform.position;
 
-        // VIRA O INIMIGO
+        // Vira o inimigo na direção do movimento
         if (sr != null)
             sr.flipX = alvo.x < inimigoTransform.position.x;
 
-        // MOVIMENTA
+        // Movimenta o inimigo
         inimigoTransform.position = Vector3.MoveTowards(
             inimigoTransform.position,
             alvo,
@@ -171,7 +156,7 @@ public class NewBehaviourScript : MonoBehaviour
         if (animator != null)
             animator.SetBool("Andando", true);
 
-        // VERIFICA SE CHEGOU AO PONTO
+        // Verifica se chegou ao ponto
         if (Vector3.Distance(inimigoTransform.position, alvo) <= 0.5f)
         {
             i++;
@@ -182,7 +167,7 @@ public class NewBehaviourScript : MonoBehaviour
             if (animator != null)
                 animator.SetBool("Andando", false);
 
-            // VERIFICA O FINAL DA PATRULHA
+            // Verifica o final da patrulha
             if (i >= pontos.Length)
             {
                 if (loop)
@@ -191,18 +176,5 @@ public class NewBehaviourScript : MonoBehaviour
                     seMovendo = false;
             }
         }
-    }
-
-    // =========================
-    // FINAL DO JOGO
-    // =========================
-
-    IEnumerator AbrirCreditos()
-    {
-        // Aguarda a animação de morte do chefão
-        yield return new WaitForSeconds(tempoAntesDosCreditos);
-
-        // Carrega a tela de créditos
-        SceneManager.LoadScene("Creditos");
     }
 }
