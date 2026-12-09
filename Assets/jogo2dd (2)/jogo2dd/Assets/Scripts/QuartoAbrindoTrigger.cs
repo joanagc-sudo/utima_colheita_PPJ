@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -35,22 +34,24 @@ public class QuartoAbrindoTrigger : MonoBehaviour
 
     IEnumerator EntrarNaFase2()
     {
-        // Espera a porta abrir e Jorge passar
         yield return new WaitForSeconds(tempoParaMostrarTela);
 
-        // Mostra a tela preta
-        telaTransicao.SetActive(true);
+        if (telaTransicao != null)
+        {
+            telaTransicao.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("Tela de transição não foi atribuída!");
+        }
 
-        // Toca o som do monstro
         if (somMonstro != null)
         {
             somMonstro.Play();
         }
 
-        // Aguarda o texto e o som
         yield return new WaitForSeconds(tempoNaTela);
 
-        // Carrega a Fase 2
         SceneManager.LoadScene(nomeDaFase2);
     }
 }

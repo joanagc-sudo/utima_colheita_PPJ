@@ -14,7 +14,7 @@ public class EntrarCeleiro : MonoBehaviour
             entrou = true;
 
             // Carrega a cena do interior do celeiro
-            SceneManager.LoadScene("Fase3");
+            SceneManager.LoadScene("CutSceneCeleiro");
         }
     }
 }

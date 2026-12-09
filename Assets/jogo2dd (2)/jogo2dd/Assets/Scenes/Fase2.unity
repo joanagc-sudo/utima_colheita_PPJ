@@ -1786,6 +1786,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!212 &70938051
 SpriteRenderer:
@@ -11533,6 +11535,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &553891608
 MonoBehaviour:
@@ -11554,7 +11558,6 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
-  tempoAntesDosCreditos: 3
 --- !u!4 &553891609
 Transform:
   m_ObjectHideFlags: 0
@@ -14842,6 +14845,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!212 &751104173
 SpriteRenderer:
@@ -17417,6 +17422,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!212 &864199174
 SpriteRenderer:
@@ -18557,6 +18564,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &943575341
 MonoBehaviour:
@@ -18578,7 +18587,6 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
-  tempoAntesDosCreditos: 3
 --- !u!4 &943575342
 Transform:
   m_ObjectHideFlags: 0
@@ -20173,6 +20181,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!212 &989494673
 SpriteRenderer:
@@ -22471,6 +22481,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &1123163116
 MonoBehaviour:
@@ -22492,7 +22504,6 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
-  tempoAntesDosCreditos: 3
 --- !u!4 &1123163117
 Transform:
   m_ObjectHideFlags: 0
@@ -24188,7 +24199,7 @@ Transform:
   m_GameObject: {fileID: 1263270408}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 33.68, y: -8.42, z: 0}
+  m_LocalPosition: {x: 33.68, y: -7.36, z: 0}
   m_LocalScale: {x: 0.3, y: 0.3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -24276,6 +24287,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 8300000, guid: 903ae94db7595d34da780453f4932a41, type: 3}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &1263270416
 MonoBehaviour:
@@ -24844,6 +24857,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &1293729302
 MonoBehaviour:
@@ -24865,7 +24880,6 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
-  tempoAntesDosCreditos: 3
 --- !u!4 &1293729303
 Transform:
   m_ObjectHideFlags: 0
@@ -31606,6 +31620,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &1644024531
 MonoBehaviour:
@@ -31627,7 +31643,6 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
-  tempoAntesDosCreditos: 3
 --- !u!4 &1644024532
 Transform:
   m_ObjectHideFlags: 0
@@ -32009,6 +32024,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!114 &1664574832
 MonoBehaviour:
@@ -32030,7 +32047,6 @@ MonoBehaviour:
   velocidade: 2
   espera: 0.5
   loop: 1
-  tempoAntesDosCreditos: 3
 --- !u!4 &1664574833
 Transform:
   m_ObjectHideFlags: 0
@@ -39078,6 +39094,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!212 &2034737483
 SpriteRenderer:
@@ -40636,6 +40654,8 @@ MonoBehaviour:
   volumeDano: 1
   somRenascer: {fileID: 0}
   volumeRenascer: 1
+  bossFinal: 0
+  nomeCenaFinal: CenaFinal
   mostrarLogs: 1
 --- !u!212 &2098059978
 SpriteRenderer:

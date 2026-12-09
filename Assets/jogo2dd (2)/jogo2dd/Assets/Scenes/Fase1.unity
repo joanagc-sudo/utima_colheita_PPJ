@@ -4753,7 +4753,7 @@ Animator:
   m_GameObject: {fileID: 578517648}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: be29a87baaed57749860f86913ed90ed, type: 2}
+  m_Controller: {fileID: 0}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -6806,8 +6806,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2, y: 2}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 42.251526, y: 2}
+  m_SizeDelta: {x: 421.1325, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &821933160
 MonoBehaviour:
@@ -7465,8 +7465,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 18
-  m_fontSizeBase: 18
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -7503,7 +7503,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -54.870308, y: 0, z: -218.5736, w: 0}
+  m_margin: {x: -54.870308, y: 0, z: -218.5736, w: -60.222046}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -8940,7 +8940,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 46, y: -50}
+  m_AnchoredPosition: {x: 50, y: -75}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1031923938
@@ -9043,7 +9043,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 74.928986, y: 18.325012, z: 75.68535, w: 25.066711}
+  m_margin: {x: 59.13899, y: 9.965601, z: 58.78073, w: 25.066711}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -10042,6 +10042,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3727413499427242619, guid: a3d3ed7741b85c24c94c178fea46ccc0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1141426257}
+    - targetCorrespondingSourceObject: {fileID: 3727413499427242619, guid: a3d3ed7741b85c24c94c178fea46ccc0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1141426260}
   m_SourcePrefab: {fileID: 100100000, guid: a3d3ed7741b85c24c94c178fea46ccc0, type: 3}
 --- !u!1 &1141426253 stripped
 GameObject:
@@ -10112,6 +10115,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.62, y: 0.6380104}
   m_EdgeRadius: 0
+--- !u!95 &1141426260
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1141426253}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: be29a87baaed57749860f86913ed90ed, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &1147758969 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6511416679408940073, guid: f8fe2815b2de7824ba12d2a9d808f0d9, type: 3}
@@ -11239,7 +11264,7 @@ Transform:
   m_GameObject: {fileID: 1263270408}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 31.2, y: 4.974, z: 0}
+  m_LocalPosition: {x: 32.088, y: 5.78, z: 0}
   m_LocalScale: {x: 0.253, y: 0.2453, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

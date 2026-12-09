@@ -38,7 +38,7 @@ public class CenaFinal : MonoBehaviour
 
     private string[] historia =
     {
-        "Após uma batalha intensa, Jorge finalmente consegue derrotar o Faminto utilizando seu machado.",
+        "Após uma batalha intensa, Jorge finalmente consegue derrotar o Faminto utilizando sua enxada.",
 
         "Porém, com a criatura derrotada, algo ainda parecia errado.",
 
