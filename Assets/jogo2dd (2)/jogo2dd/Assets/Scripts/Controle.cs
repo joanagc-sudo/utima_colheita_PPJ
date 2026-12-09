@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 
@@ -49,14 +50,42 @@ public class Controle : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         saude = GetComponent<Saude>();
 
-        // AudioSource próprio para os efeitos (criado sozinho se não existir)
+        // Reinicia os controles ao entrar na fase
+        MoveX = 0f;
+
+        ControleMobile.esquerda = false;
+        ControleMobile.direita = false;
+        ControleMobile.pulo = false;
+        ControleMobile.tiro = false;
+
+        puloAnterior = false;
+        tiroAnterior = false;
+        recebendoImpulso = false;
+        renascendo = false;
+
+        // Para o movimento horizontal inicial
+        if (rb != null)
+        {
+            rb.velocity = new Vector2(0f, rb.velocity.y);
+            rb.angularVelocity = 0f;
+            rb.constraints |= RigidbodyConstraints2D.FreezeRotation;
+        }
+
+        // Reinicia a animação de movimento
+        if (animator != null)
+        {
+            animator.SetBool("Correndo", false);
+        }
+
+        // AudioSource próprio para os efeitos
         fonteSom = GetComponent<AudioSource>();
+
         if (fonteSom == null)
             fonteSom = gameObject.AddComponent<AudioSource>();
 
         fonteSom.playOnAwake = false;
         fonteSom.loop = false;
-        fonteSom.spatialBlend = 0f;   // som 2D
+        fonteSom.spatialBlend = 0f;
 
         // Salva a posição inicial da Gina
         posicaoInicial = transform.position;
@@ -69,9 +98,6 @@ public class Controle : MonoBehaviour
 
         if (terra == null)
             Debug.LogError("Arraste o objeto Terra no Inspector!");
-
-        if (rb != null)
-            rb.constraints |= RigidbodyConstraints2D.FreezeRotation;
 
         gcPlayer = Pontos.gc;
 
@@ -109,7 +135,7 @@ public class Controle : MonoBehaviour
         tiroAnterior = ControleMobile.tiro;
     }
 
-    // TOCAR SOM (efeitos curtos, podem se sobrepor)
+    // TOCAR SOM
     void TocarSom(AudioClip clip)
     {
         if (clip == null || fonteSom == null)
@@ -278,7 +304,7 @@ public class Controle : MonoBehaviour
             }
 
             if (GerenciadorPontuacao.instancia != null)
-                GerenciadorPontuacao.instancia.ColetarItem();   // +10
+                GerenciadorPontuacao.instancia.ColetarItem();
 
             TocarSom(somColetar);
 
@@ -286,18 +312,13 @@ public class Controle : MonoBehaviour
         }
     }
 
-    // =================================
-    // DANO E MORTE (passam pelo Saude)
-    // =================================
-
-    // Inimigo, tiro: perde 1 coração
+    // DANO E MORTE
     public void LevarDano()
     {
         if (saude != null)
             saude.dano(1);
     }
 
-    // Abismo, espinho mortal: perde 1 coração e renasce
     public void Morrer()
     {
         if (saude != null)
@@ -314,7 +335,6 @@ public class Controle : MonoBehaviour
 
         renascendo = true;
 
-        // Cancela impulso
         if (rotinaImpulso != null)
         {
             StopCoroutine(rotinaImpulso);
@@ -323,7 +343,6 @@ public class Controle : MonoBehaviour
 
         recebendoImpulso = false;
 
-        // Escolhe o destino
         Vector3 destino = Checkpoint.TemCheckpoint
             ? Checkpoint.PosicaoRespawn
             : posicaoInicial;
@@ -332,18 +351,20 @@ public class Controle : MonoBehaviour
         Debug.Log("Checkpoint ativo: " + Checkpoint.TemCheckpoint);
         Debug.Log("Destino do renascimento: " + destino);
 
-        // Para a física
         rb.velocity = Vector2.zero;
         rb.angularVelocity = 0f;
 
-        // Teletransporta
         rb.position = new Vector2(destino.x, destino.y);
         transform.position = destino;
 
-        // Reinicia controles
         MoveX = 0;
         puloAnterior = false;
         tiroAnterior = false;
+
+        ControleMobile.esquerda = false;
+        ControleMobile.direita = false;
+        ControleMobile.pulo = false;
+        ControleMobile.tiro = false;
 
         if (animator != null)
         {
